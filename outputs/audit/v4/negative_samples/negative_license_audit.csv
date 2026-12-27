@@ -1,0 +1,61 @@
+filename,split,in_negatives_report,has_scene,has_wikimedia_title,has_source_url,has_license,has_artist,missing_fields,license
+negative_001.jpg,train,True,True,True,True,True,True,,CC BY 4.0
+negative_002.jpg,train,True,True,True,True,True,True,,No restrictions
+negative_003.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_004.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_005.jpg,train,True,True,True,True,True,True,,Public domain
+negative_006.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_007.jpg,train,True,True,True,True,True,True,,CC BY 2.0
+negative_008.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_009.jpg,train,True,True,True,True,True,True,,CC0
+negative_010.jpg,train,True,True,True,True,True,True,,CC BY 2.0
+negative_011.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_012.jpg,train,True,True,True,True,True,True,,CC BY-SA 2.0
+negative_013.jpg,train,True,True,True,True,True,True,,CC0
+negative_014.jpg,train,True,True,True,True,True,True,,No restrictions
+negative_015.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_016.jpg,train,True,True,True,True,True,True,,CC0
+negative_017.jpg,train,True,True,True,True,True,True,,CC BY-SA 3.0
+negative_018.jpg,train,True,True,True,True,True,True,,CC0
+negative_019.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_020.jpg,train,True,True,True,True,True,True,,CC BY 2.0
+negative_021.jpg,train,True,True,True,True,True,True,,CC0
+negative_022.jpg,train,True,True,True,True,True,True,,CC0
+negative_023.jpg,train,True,True,True,True,True,True,,CC0
+negative_024.jpg,train,True,True,True,True,True,True,,CC0
+negative_025.jpg,train,True,True,True,True,True,True,,CC BY-SA 3.0
+negative_026.jpg,train,True,True,True,True,True,True,,No restrictions
+negative_027.jpg,train,True,True,True,True,True,True,,CC BY 2.0
+negative_028.jpg,train,True,True,True,True,True,True,,CC BY 2.0
+negative_029.jpg,train,True,True,True,True,True,True,,Public domain
+negative_030.jpg,train,True,True,True,True,True,True,,CC BY 2.0
+negative_031.jpg,train,True,True,True,True,True,True,,CC BY-SA 3.0
+negative_032.jpg,train,True,True,True,True,True,True,,CC BY 3.0
+negative_033.jpg,train,True,True,True,True,True,True,,CC0
+negative_034.jpg,train,True,True,True,True,True,True,,Public domain
+negative_035.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_036.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_037.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_038.jpg,train,True,True,True,True,True,True,,CC BY 2.0
+negative_039.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_040.jpg,train,True,True,True,True,True,True,,CC BY 2.0
+negative_041.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_042.jpg,train,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_043.jpg,val,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_044.jpg,val,True,True,True,True,True,True,,CC BY-SA 3.0
+negative_045.jpg,val,True,True,True,True,True,True,,CC BY-SA 2.0
+negative_046.jpg,val,True,True,True,True,True,True,,Public domain
+negative_047.jpg,val,True,True,True,True,True,True,,CC BY 4.0
+negative_048.jpg,val,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_049.jpg,val,True,True,True,True,True,True,,CC BY 2.0
+negative_050.jpg,val,True,True,True,True,True,True,,CC BY 2.0
+negative_051.jpg,val,True,True,True,True,True,True,,CC0
+negative_052.jpg,test,True,True,True,True,True,True,,CC BY 2.0
+negative_053.jpg,test,True,True,True,True,True,True,,CC BY 4.0
+negative_054.jpg,test,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_055.jpg,test,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_056.jpg,test,True,True,True,True,True,True,,CC BY 2.0
+negative_057.jpg,test,True,True,True,True,True,True,,CC BY-SA 4.0
+negative_058.jpg,test,True,True,True,True,True,True,,CC BY 2.0
+negative_059.jpg,test,True,True,True,True,True,True,,CC BY 2.0
+negative_060.jpg,test,True,True,True,True,True,True,,CC BY 2.0

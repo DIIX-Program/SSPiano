@@ -1,0 +1,380 @@
+filename,brand,class_id,split,x_center,y_center,width,height,note,source_type
+yamaha1_clean.jpg,Yamaha,0,train,0.492500,0.530000,0.335000,0.172000,,real_photo_cleaned
+yamaha3_clean.jpg,Yamaha,0,val,0.477500,0.422000,0.245000,0.084000,,real_photo_cleaned
+yamaha4_clean.jpg,Yamaha,0,test,0.560000,0.465000,0.180000,0.134000,,real_photo_cleaned
+yamaha6_clean.jpg,Yamaha,0,train,0.362500,0.513000,0.195000,0.130000,,real_photo_cleaned
+yamaha7_clean.jpg,Yamaha,0,train,0.197500,0.746000,0.245000,0.088000,,real_photo_cleaned
+yamaha8_clean.jpg,Yamaha,0,train,0.642500,0.753000,0.155000,0.114000,,real_photo_cleaned
+yamaha9_clean.jpg,Yamaha,0,test,0.852500,0.625000,0.205000,0.090000,,real_photo_cleaned
+yamaha11_clean.jpg,Yamaha,0,train,0.512500,0.667000,0.155000,0.086000,,real_photo_cleaned
+yamaha12_clean.jpg,Yamaha,0,test,0.162500,0.679000,0.185000,0.106000,,real_photo_cleaned
+yamaha13_clean.jpg,Yamaha,0,val,0.537500,0.460000,0.255000,0.164000,,real_photo_cleaned
+yamaha14_clean.jpg,Yamaha,0,train,0.497500,0.565000,0.265000,0.046000,,real_photo_cleaned
+yamaha16_clean.jpg,Yamaha,0,train,0.567500,0.421000,0.135000,0.082000,,real_photo_cleaned
+yamaha17_clean.jpg,Yamaha,0,train,0.385000,0.543000,0.350000,0.162000,,real_photo_cleaned
+yamaha18_clean.jpg,Yamaha,0,train,0.535000,0.384000,0.360000,0.112000,,real_photo_cleaned
+yamaha19_clean.jpg,Yamaha,0,train,0.495000,0.318000,0.210000,0.072000,,real_photo_cleaned
+yamaha20_clean.jpg,Yamaha,0,val,0.410000,0.414000,0.160000,0.088000,,real_photo_cleaned
+yamaha24_clean.jpg,Yamaha,0,train,0.510000,0.465000,0.064000,0.034000,logo faint/damaged from earlier watermark removal; box is best-estimate,real_photo_cleaned
+yamaha26_clean.jpg,Yamaha,0,val,0.532500,0.347000,0.095000,0.022000,,real_photo_cleaned
+yamaha27_clean.jpg,Yamaha,0,train,0.535000,0.318000,0.110000,0.028000,,real_photo_cleaned
+yamaha28_clean.jpg,Yamaha,0,train,0.502500,0.376000,0.105000,0.020000,,real_photo_cleaned
+yamaha_ai_01_front_white.jpg,Yamaha,0,train,0.497500,0.467000,0.115000,0.022000,,ai_generated
+yamaha_ai_02_left_walnut.jpg,Yamaha,0,val,0.547500,0.367000,0.155000,0.054000,,ai_generated
+yamaha_ai_03_macro_black.jpg,Yamaha,0,train,0.485000,0.496000,0.380000,0.092000,,ai_generated
+yamaha_ai_04_grand_stage.jpg,Yamaha,0,train,0.309500,0.542000,0.069000,0.046000,,ai_generated
+yamaha1_aug.jpg,Yamaha,0,train,0.617500,0.662000,0.415000,0.216000,,augmented_from_real
+yamaha27_aug.jpg,Yamaha,0,train,0.362500,0.218000,0.205000,0.060000,,augmented_from_real
+yamaha3_aug.jpg,Yamaha,0,val,0.562500,0.431000,0.295000,0.114000,,augmented_from_real
+yamaha4_aug.jpg,Yamaha,0,test,0.462000,0.554000,0.218000,0.160000,,augmented_from_real
+yamaha6_aug.jpg,Yamaha,0,train,0.370000,0.548000,0.440000,0.264000,,augmented_from_real
+yamaha7_aug.jpg,Yamaha,0,train,0.235000,0.698000,0.270000,0.108000,,augmented_from_real
+yamaha8_aug.jpg,Yamaha,0,train,0.590000,0.713000,0.160000,0.126000,,augmented_from_real
+yamaha9_aug.jpg,Yamaha,0,test,0.820000,0.551000,0.240000,0.094000,,augmented_from_real
+yamaha11_aug.jpg,Yamaha,0,train,0.420000,0.613000,0.180000,0.106000,,augmented_from_real
+yamaha12_aug.jpg,Yamaha,0,test,0.115000,0.632000,0.230000,0.128000,,augmented_from_real
+yamaha13_aug.jpg,Yamaha,0,val,0.672500,0.500000,0.305000,0.192000,,augmented_from_real
+yamaha14_aug.jpg,Yamaha,0,train,0.362500,0.476000,0.355000,0.060000,,augmented_from_real
+yamaha16_aug.jpg,Yamaha,0,train,0.830000,0.265000,0.340000,0.238000,,augmented_from_real
+yamaha17_aug.jpg,Yamaha,0,train,0.420000,0.514000,0.820000,0.380000,,augmented_from_real
+yamaha18_aug.jpg,Yamaha,0,train,0.497500,0.377000,0.385000,0.122000,,augmented_from_real
+yamaha19_aug.jpg,Yamaha,0,train,0.612500,0.398000,0.255000,0.092000,,augmented_from_real
+yamaha20_aug.jpg,Yamaha,0,val,0.200000,0.446000,0.240000,0.132000,,augmented_from_real
+yamaha26_aug.jpg,Yamaha,0,val,0.857500,0.149000,0.185000,0.046000,,augmented_from_real
+yamaha28_aug.jpg,Yamaha,0,train,0.375000,0.557000,0.180000,0.030000,,augmented_from_real
+yamaha_ai_01_front_white_aug.jpg,Yamaha,0,train,0.615000,0.276000,0.190000,0.032000,,augmented_from_ai
+yamaha_ai_02_left_walnut_aug.jpg,Yamaha,0,val,0.250000,0.458000,0.270000,0.112000,,augmented_from_ai
+yamaha_ai_03_macro_black_aug.jpg,Yamaha,0,train,0.570000,0.310000,0.690000,0.164000,,augmented_from_ai
+yamaha_ai_04_grand_stage_aug.jpg,Yamaha,0,train,0.575000,0.593000,0.150000,0.090000,,augmented_from_ai
+roalnd12_clean.jpg,Roland,1,train,0.570000,0.196000,0.130000,0.056000,,real_photo_cleaned
+rolan19_clean.jpg,Roland,1,train,0.450000,0.502000,0.070000,0.032000,,real_photo_cleaned
+rolan21_clean.jpg,Roland,1,val,0.652500,0.366000,0.165000,0.064000,,real_photo_cleaned
+roland1_clean.jpg,Roland,1,train,0.497500,0.212000,0.205000,0.036000,,real_photo_cleaned
+roland2_clean.jpg,Roland,1,val,0.685000,0.179000,0.090000,0.038000,,real_photo_cleaned
+roland3_clean.jpg,Roland,1,test,0.502500,0.418000,0.105000,0.028000,,real_photo_cleaned
+roland4_clean.jpg,Roland,1,train,0.352500,0.261000,0.065000,0.034000,,real_photo_cleaned
+roland5_clean.jpg,Roland,1,train,0.492500,0.426000,0.055000,0.020000,,real_photo_cleaned
+roland6_clean.jpg,Roland,1,train,0.610000,0.489000,0.060000,0.022000,,real_photo_cleaned
+roland8_clean.jpg,Roland,1,val,0.882500,0.455000,0.135000,0.064000,,real_photo_cleaned
+roland9_clean.jpg,Roland,1,train,0.505000,0.730000,0.200000,0.040000,,real_photo_cleaned
+roland10_clean.jpg,Roland,1,train,0.637500,0.265000,0.185000,0.070000,,real_photo_cleaned
+roland11_clean.jpg,Roland,1,train,0.570000,0.214000,0.140000,0.056000,,real_photo_cleaned
+roland13_clean.jpg,Roland,1,train,0.560000,0.340000,0.190000,0.092000,,real_photo_cleaned
+roland14_clean.jpg,Roland,1,train,0.722500,0.130000,0.135000,0.068000,,real_photo_cleaned
+roland15_clean.jpg,Roland,1,val,0.627500,0.373000,0.165000,0.038000,,real_photo_cleaned
+roland16_clean.jpg,Roland,1,train,0.500000,0.326000,0.160000,0.032000,,real_photo_cleaned
+roland16b_clean.jpg,Roland,1,train,0.512500,0.295000,0.165000,0.086000,,real_photo_cleaned
+roland17_clean.jpg,Roland,1,train,0.517500,0.446000,0.265000,0.048000,,real_photo_cleaned
+roland18_clean.jpg,Roland,1,train,0.517500,0.385000,0.185000,0.034000,,real_photo_cleaned
+roland20_clean.jpg,Roland,1,test,0.502500,0.375000,0.055000,0.014000,,real_photo_cleaned
+roland22_clean.jpg,Roland,1,val,0.492500,0.237000,0.185000,0.038000,,real_photo_cleaned
+roland23_clean.jpg,Roland,1,train,0.309000,0.205500,0.166000,0.107000,,real_photo_cleaned
+roland24_clean.jpg,Roland,1,test,0.290000,0.430000,0.080000,0.024000,,real_photo_cleaned
+roland26_clean.jpg,Roland,1,train,0.440000,0.452000,0.190000,0.044000,,real_photo_cleaned
+roland_ai_01_front_black.jpg,Roland,1,train,0.502500,0.478000,0.075000,0.024000,,ai_generated
+roland_ai_02_left_white.jpg,Roland,1,train,0.602500,0.323000,0.095000,0.038000,,ai_generated
+roland_ai_03_right_walnut.jpg,Roland,1,val,0.430000,0.450000,0.060000,0.028000,,ai_generated
+roland_ai_04_grand_black.jpg,Roland,1,train,0.299000,0.492500,0.050000,0.041000,tiny logo,ai_generated
+roland1_aug.jpg,Roland,1,train,0.642500,0.273000,0.255000,0.042000,,augmented_from_real
+roland2_aug.jpg,Roland,1,val,0.430000,0.119000,0.170000,0.090000,,augmented_from_real
+roland3_aug.jpg,Roland,1,test,0.502500,0.358000,0.135000,0.028000,,augmented_from_real
+roland4_aug.jpg,Roland,1,train,0.380000,0.294000,0.120000,0.060000,,augmented_from_real
+roland6_aug.jpg,Roland,1,train,0.260000,0.267000,0.090000,0.034000,,augmented_from_real
+roland8_aug.jpg,Roland,1,val,0.802500,0.529000,0.215000,0.090000,,augmented_from_real
+roalnd12_aug.jpg,Roland,1,train,0.690000,0.241000,0.150000,0.070000,,augmented_from_real
+roland15_aug.jpg,Roland,1,val,0.670000,0.356000,0.270000,0.048000,,augmented_from_real
+roland16_aug.jpg,Roland,1,train,0.430000,0.400000,0.190000,0.032000,,augmented_from_real
+roland16b_aug.jpg,Roland,1,train,0.225000,0.271000,0.260000,0.130000,,augmented_from_real
+roland18_aug.jpg,Roland,1,train,0.582500,0.600000,0.285000,0.048000,,augmented_from_real
+roland22_aug.jpg,Roland,1,val,0.332500,0.157000,0.405000,0.070000,,augmented_from_real
+roland23_aug.jpg,Roland,1,train,0.589000,0.156500,0.314000,0.207000,,augmented_from_real
+roland17_aug.jpg,Roland,1,train,0.435000,0.545000,0.420000,0.070000,,augmented_from_real
+roland26_aug.jpg,Roland,1,train,0.457500,0.343000,0.485000,0.106000,,augmented_from_real
+roland13_aug.jpg,Roland,1,train,0.634000,0.601500,0.318000,0.153000,,augmented_from_real
+roland_ai_05_macro_burgundy.jpg,Roland,1,train,0.505000,0.445000,0.400000,0.110000,,ai_generated
+roland_ai_06_hands_white.jpg,Roland,1,train,0.542500,0.356000,0.115000,0.040000,,ai_generated
+roland_ai_07_side_cream.jpg,Roland,1,train,0.555000,0.417000,0.070000,0.030000,,ai_generated
+roland_ai_08_low_charcoal.jpg,Roland,1,train,0.402500,0.337000,0.105000,0.046000,,ai_generated
+kawai1_clean.jpg,Kawai,2,test,0.452500,0.338000,0.085000,0.020000,,real_photo_cleaned
+kawai2_clean.jpg,Kawai,2,train,0.515000,0.271000,0.410000,0.066000,,real_photo_cleaned
+kawai3_clean.jpg,Kawai,2,train,0.385000,0.663000,0.170000,0.058000,,real_photo_cleaned
+kawai4_clean.jpg,Kawai,2,val,0.452500,0.485000,0.435000,0.134000,,real_photo_cleaned
+kawai5_clean.jpg,Kawai,2,train,0.527500,0.252000,0.475000,0.076000,,real_photo_cleaned
+kawai5b_clean.jpg,Kawai,2,train,0.675000,0.573000,0.270000,0.086000,,real_photo_cleaned
+kawai6_clean.jpg,Kawai,2,train,0.470000,0.551000,0.240000,0.078000,,real_photo_cleaned
+kawai7_clean.jpg,Kawai,2,train,0.532500,0.451000,0.225000,0.066000,,real_photo_cleaned
+kawai8_clean.jpg,Kawai,2,train,0.322500,0.328000,0.135000,0.068000,,real_photo_cleaned
+kawai9_clean.jpg,Kawai,2,train,0.214000,0.431500,0.232000,0.107000,,real_photo_cleaned
+kawai10_clean.jpg,Kawai,2,val,0.510000,0.492000,0.230000,0.044000,,real_photo_cleaned
+kawai11_clean.jpg,Kawai,2,train,0.682500,0.559000,0.185000,0.054000,,real_photo_cleaned
+kawai12_clean.jpg,Kawai,2,train,0.524500,0.363000,0.115000,0.028000,"tiny low-contrast logo on white fallboard, side view",real_photo_cleaned
+kawai13_clean.jpg,Kawai,2,train,0.262500,0.381000,0.155000,0.070000,,real_photo_cleaned
+kawai16_clean.jpg,Kawai,2,train,0.524000,0.467500,0.452000,0.277000,,real_photo_cleaned
+kawai17_clean.jpg,Kawai,2,val,0.487500,0.461000,0.515000,0.306000,,real_photo_cleaned
+kawai19_clean.jpg,Kawai,2,train,0.307500,0.686000,0.445000,0.236000,,real_photo_cleaned
+kawai20_clean.jpg,Kawai,2,train,0.495000,0.399000,0.120000,0.030000,,real_photo_cleaned
+kawai21_clean.jpg,Kawai,2,test,0.512500,0.278000,0.315000,0.052000,,real_photo_cleaned
+kawai22_clean.jpg,Kawai,2,train,0.527500,0.380000,0.465000,0.068000,,real_photo_cleaned
+kawai24_clean.jpg,Kawai,2,val,0.570000,0.534000,0.140000,0.028000,,real_photo_cleaned
+kawai25_clean.jpg,Kawai,2,test,0.462500,0.486000,0.155000,0.036000,,real_photo_cleaned
+kawai26_clean.jpg,Kawai,2,train,0.525000,0.459000,0.320000,0.098000,,real_photo_cleaned
+kawai27_clean.jpg,Kawai,2,train,0.585000,0.338000,0.310000,0.056000,,real_photo_cleaned
+kawai28_clean.jpg,Kawai,2,train,0.422500,0.615000,0.155000,0.102000,,real_photo_cleaned
+kawai29_clean.jpg,Kawai,2,val,0.542500,0.424000,0.145000,0.052000,,real_photo_cleaned
+kawai30_clean.jpg,Kawai,2,test,0.525000,0.190000,0.140000,0.072000,,real_photo_cleaned
+kawai_clean.jpg,Kawai,2,train,0.565000,0.387000,0.090000,0.022000,,real_photo_cleaned
+kawai_ai_01_front_black.jpg,Kawai,2,train,0.502500,0.450000,0.145000,0.028000,,ai_generated
+kawai_ai_02_right_white.jpg,Kawai,2,val,0.410000,0.455000,0.160000,0.058000,,ai_generated
+kawai_ai_03_macro_walnut.jpg,Kawai,2,test,0.505000,0.349000,0.420000,0.082000,,ai_generated
+kawai_ai_04_hands_cream.jpg,Kawai,2,train,0.630000,0.525000,0.190000,0.062000,,ai_generated
+kawai2_aug.jpg,Kawai,2,train,0.602500,0.317000,0.485000,0.070000,,augmented_from_real
+kawai3_aug.jpg,Kawai,2,train,0.265000,0.596000,0.180000,0.076000,,augmented_from_real
+kawai4_aug.jpg,Kawai,2,val,0.530000,0.390000,0.500000,0.160000,,augmented_from_real
+kawai5_aug.jpg,Kawai,2,train,0.460000,0.298000,0.560000,0.084000,,augmented_from_real
+kawai6_aug.jpg,Kawai,2,train,0.562500,0.514000,0.315000,0.108000,,augmented_from_real
+kawai7_aug.jpg,Kawai,2,train,0.682500,0.409000,0.295000,0.078000,,augmented_from_real
+kawai8_aug.jpg,Kawai,2,train,0.197500,0.345000,0.155000,0.074000,,augmented_from_real
+kawai9_aug.jpg,Kawai,2,train,0.257500,0.508000,0.295000,0.136000,,augmented_from_real
+kawai10_aug.jpg,Kawai,2,val,0.437500,0.581000,0.275000,0.042000,,augmented_from_real
+kawai16_aug.jpg,Kawai,2,train,0.565000,0.390000,0.710000,0.436000,,augmented_from_real
+kawai17_aug.jpg,Kawai,2,val,0.592500,0.429000,0.645000,0.370000,,augmented_from_real
+kawai19_aug.jpg,Kawai,2,train,0.257500,0.671000,0.465000,0.238000,,augmented_from_real
+kawai21_aug.jpg,Kawai,2,test,0.607500,0.181000,0.495000,0.074000,,augmented_from_real
+kawai30_aug.jpg,Kawai,2,test,0.517500,0.189000,0.195000,0.098000,,augmented_from_real
+kawai5b_aug.jpg,Kawai,2,train,0.752500,0.536000,0.445000,0.148000,,augmented_from_real
+kawai13_aug.jpg,Kawai,2,train,0.375000,0.418000,0.210000,0.088000,,augmented_from_real
+kawai27_aug.jpg,Kawai,2,train,0.330000,0.199000,0.610000,0.114000,,augmented_from_real
+casio1_clean.jpg,Casio,3,train,0.560000,0.396000,0.060000,0.020000,,real_photo_cleaned
+casio2_clean.jpg,Casio,3,train,0.392500,0.408000,0.055000,0.016000,,real_photo_cleaned
+casio6_clean.jpg,Casio,3,train,0.540000,0.239000,0.060000,0.018000,,real_photo_cleaned
+casio7_clean.jpg,Casio,3,val,0.482500,0.196000,0.055000,0.016000,,real_photo_cleaned
+casio8_clean.jpg,Casio,3,train,0.507500,0.320000,0.055000,0.016000,,real_photo_cleaned
+casio9_clean.jpg,Casio,3,val,0.517500,0.336000,0.055000,0.016000,,real_photo_cleaned
+casio11_clean.jpg,Casio,3,test,0.262500,0.270000,0.065000,0.016000,,real_photo_cleaned
+casio_ai_01_front_white.jpg,Casio,3,train,0.505000,0.319000,0.060000,0.014000,,ai_generated
+casio_ai_02_left_walnut.jpg,Casio,3,val,0.487500,0.320000,0.055000,0.016000,,ai_generated
+casio_ai_03_macro_black.jpg,Casio,3,train,0.505000,0.501000,0.250000,0.050000,,ai_generated
+casio_ai_04_hands_cream.jpg,Casio,3,train,0.485000,0.429000,0.080000,0.022000,,ai_generated
+casio1_aug1.jpg,Casio,3,train,0.577500,0.380000,0.085000,0.036000,,augmented_from_real
+casio1_aug2.jpg,Casio,3,train,0.337500,0.390000,0.115000,0.044000,,augmented_from_real
+casio1_aug3.jpg,Casio,3,train,0.552500,0.327000,0.135000,0.058000,,augmented_from_real
+casio2_aug1.jpg,Casio,3,train,0.402500,0.407000,0.095000,0.038000,,augmented_from_real
+casio2_aug2.jpg,Casio,3,train,0.102500,0.496000,0.115000,0.044000,,augmented_from_real
+casio2_aug3.jpg,Casio,3,train,0.280000,0.456000,0.140000,0.056000,,augmented_from_real
+casio6_aug1.jpg,Casio,3,train,0.577500,0.278000,0.065000,0.024000,,augmented_from_real
+casio6_aug2.jpg,Casio,3,train,0.450000,0.281000,0.080000,0.026000,,augmented_from_real
+casio6_aug3.jpg,Casio,3,train,0.585000,0.185000,0.100000,0.034000,,augmented_from_real
+casio7_aug1.jpg,Casio,3,val,0.387500,0.227000,0.065000,0.022000,,augmented_from_real
+casio7_aug2.jpg,Casio,3,val,0.257500,0.252000,0.075000,0.028000,,augmented_from_real
+casio7_aug3.jpg,Casio,3,val,0.052500,0.148000,0.095000,0.032000,,augmented_from_real
+casio8_aug1.jpg,Casio,3,train,0.590000,0.304000,0.080000,0.024000,,augmented_from_real
+casio8_aug2.jpg,Casio,3,train,0.420000,0.227000,0.090000,0.026000,,augmented_from_real
+casio8_aug3.jpg,Casio,3,train,0.592500,0.118000,0.115000,0.032000,,augmented_from_real
+casio9_aug1.jpg,Casio,3,val,0.572500,0.331000,0.065000,0.018000,,augmented_from_real
+casio9_aug2.jpg,Casio,3,val,0.395000,0.289000,0.070000,0.022000,,augmented_from_real
+casio9_aug3.jpg,Casio,3,val,0.567500,0.192000,0.095000,0.028000,,augmented_from_real
+casio11_aug1.jpg,Casio,3,test,0.412500,0.232000,0.095000,0.024000,,augmented_from_real
+casio11_aug2.jpg,Casio,3,test,0.500000,0.285000,0.120000,0.030000,,augmented_from_real
+casio11_aug3.jpg,Casio,3,test,0.637500,0.359000,0.145000,0.034000,,augmented_from_real
+casio_ai_01_front_white_aug1.jpg,Casio,3,train,0.590000,0.302000,0.080000,0.020000,,augmented_from_ai
+casio_ai_01_front_white_aug2.jpg,Casio,3,train,0.422500,0.368000,0.095000,0.024000,,augmented_from_ai
+casio_ai_01_front_white_aug3.jpg,Casio,3,train,0.592500,0.336000,0.115000,0.032000,,augmented_from_ai
+casio_ai_02_left_walnut_aug1.jpg,Casio,3,val,0.345000,0.314000,0.070000,0.024000,,augmented_from_ai
+casio_ai_02_left_walnut_aug2.jpg,Casio,3,val,0.115000,0.377000,0.070000,0.026000,,augmented_from_ai
+casio_ai_02_left_walnut_aug3.jpg,Casio,3,val,0.205000,0.387000,0.090000,0.034000,,augmented_from_ai
+casio_ai_03_macro_black_aug1.jpg,Casio,3,train,0.585000,0.410000,0.380000,0.072000,,augmented_from_ai
+casio_ai_03_macro_black_aug2.jpg,Casio,3,train,0.415000,0.284000,0.460000,0.088000,,augmented_from_ai
+casio_ai_03_macro_black_aug3.jpg,Casio,3,train,0.585000,0.089000,0.590000,0.110000,,augmented_from_ai
+casio_ai_04_hands_cream_aug1.jpg,Casio,3,train,0.432500,0.309000,0.115000,0.050000,,augmented_from_ai
+casio_ai_04_hands_cream_aug2.jpg,Casio,3,train,0.225000,0.163000,0.140000,0.058000,,augmented_from_ai
+casio_ai_04_hands_cream_aug3.jpg,Casio,3,train,0.342500,0.040000,0.175000,0.072000,,augmented_from_ai
+casio_ai_03_macro_black_aug4.jpg,Casio,3,train,0.382500,0.289000,0.515000,0.098000,,augmented_from_ai
+bosendorfer01_clean.jpg,Bosendorfer,4,train,0.515000,0.375000,0.410000,0.214000,,real_photo_cleaned
+bosendorfer02_clean.jpg,Bosendorfer,4,train,0.507500,0.483000,0.535000,0.162000,,real_photo_cleaned
+bosendorfer03_clean.jpg,Bosendorfer,4,val,0.275500,0.430000,0.195000,0.076000,,real_photo_cleaned
+bosendorfer03_clean.jpg,Bosendorfer,4,val,0.270000,0.687500,0.196000,0.089000,,real_photo_cleaned
+bosendorfer04_clean.jpg,Bosendorfer,4,train,0.510000,0.495000,0.540000,0.166000,,real_photo_cleaned
+bosendorfer05_clean.jpg,Bosendorfer,4,train,0.617500,0.500000,0.595000,0.536000,,real_photo_cleaned
+bosendorfer06_clean.jpg,Bosendorfer,4,train,0.310000,0.351000,0.460000,0.146000,,real_photo_cleaned
+bosendorfer07_clean.jpg,Bosendorfer,4,train,0.497500,0.418000,0.795000,0.204000,,real_photo_cleaned
+bosendorfer08_clean.jpg,Bosendorfer,4,train,0.465000,0.522000,0.410000,0.200000,,real_photo_cleaned
+bosendorfer09_clean.jpg,Bosendorfer,4,val,0.210000,0.490000,0.070000,0.040000,,real_photo_cleaned
+bosendorfer09_clean.jpg,Bosendorfer,4,val,0.722500,0.576000,0.425000,0.104000,,real_photo_cleaned
+bosendorfer10_clean.jpg,Bosendorfer,4,train,0.290000,0.528000,0.470000,0.252000,,real_photo_cleaned
+bosendorfer11_clean.jpg,Bosendorfer,4,train,0.717500,0.488000,0.175000,0.136000,,real_photo_cleaned
+bosendorfer12_clean.jpg,Bosendorfer,4,train,0.587500,0.495000,0.225000,0.118000,,real_photo_cleaned
+bosendorfer13_clean.jpg,Bosendorfer,4,train,0.482500,0.508000,0.545000,0.252000,,real_photo_cleaned
+bosendorfer14_clean.jpg,Bosendorfer,4,val,0.532500,0.582000,0.345000,0.084000,,real_photo_cleaned
+bosendorfer15_clean.jpg,Bosendorfer,4,test,0.485000,0.678000,0.440000,0.100000,,real_photo_cleaned
+bosendorfer16_clean.jpg,Bosendorfer,4,train,0.495000,0.424000,0.560000,0.240000,,real_photo_cleaned
+bosendorfer18_clean.jpg,Bosendorfer,4,train,0.505000,0.398000,0.650000,0.116000,,real_photo_cleaned
+bosendorfer19_clean.jpg,Bosendorfer,4,train,0.495000,0.462000,0.910000,0.208000,,real_photo_cleaned
+bosendorfer20_clean.jpg,Bosendorfer,4,val,0.165000,0.462000,0.160000,0.056000,,real_photo_cleaned
+bosendorfer20_clean.jpg,Bosendorfer,4,val,0.827500,0.726000,0.115000,0.108000,,real_photo_cleaned
+bosendorfer21_clean.jpg,Bosendorfer,4,test,0.497500,0.470000,0.375000,0.140000,,real_photo_cleaned
+bosendorfer_ai_01_grand_stage.jpg,Bosendorfer,4,test,0.367500,0.555000,0.145000,0.046000,,ai_generated
+bosendorfer_ai_02_left_white.jpg,Bosendorfer,4,val,0.507500,0.512000,0.265000,0.128000,,ai_generated
+bosendorfer_ai_03_macro_walnut.jpg,Bosendorfer,4,test,0.505000,0.386000,0.640000,0.112000,,ai_generated
+bosendorfer_ai_04_hands_black.jpg,Bosendorfer,4,train,0.582500,0.472000,0.225000,0.112000,,ai_generated
+bosendorfer02_aug.jpg,Bosendorfer,4,train,0.487500,0.647000,0.775000,0.214000,,augmented_from_real
+bosendorfer03_aug.jpg,Bosendorfer,4,val,0.300000,0.468000,0.220000,0.084000,,augmented_from_real
+bosendorfer03_aug.jpg,Bosendorfer,4,val,0.290000,0.750000,0.220000,0.100000,,augmented_from_real
+bosendorfer04_aug.jpg,Bosendorfer,4,train,0.580000,0.493000,0.630000,0.194000,,augmented_from_real
+bosendorfer05_aug.jpg,Bosendorfer,4,train,0.572500,0.538000,0.675000,0.584000,,augmented_from_real
+bosendorfer06_aug.jpg,Bosendorfer,4,train,0.300000,0.342000,0.500000,0.160000,,augmented_from_real
+bosendorfer07_aug.jpg,Bosendorfer,4,train,0.497500,0.379000,0.795000,0.202000,,augmented_from_real
+bosendorfer08_aug.jpg,Bosendorfer,4,train,0.420000,0.479000,0.450000,0.226000,,augmented_from_real
+bosendorfer09_aug.jpg,Bosendorfer,4,val,0.182500,0.455000,0.055000,0.058000,,augmented_from_real
+bosendorfer09_aug.jpg,Bosendorfer,4,val,0.700000,0.539000,0.460000,0.118000,,augmented_from_real
+bosendorfer10_aug.jpg,Bosendorfer,4,train,0.322500,0.575000,0.525000,0.286000,,augmented_from_real
+bosendorfer11_aug.jpg,Bosendorfer,4,train,0.617500,0.526000,0.245000,0.180000,,augmented_from_real
+bosendorfer12_aug.jpg,Bosendorfer,4,train,0.442500,0.538000,0.305000,0.156000,,augmented_from_real
+bosendorfer13_aug.jpg,Bosendorfer,4,train,0.522500,0.495000,0.575000,0.246000,,augmented_from_real
+bosendorfer14_aug.jpg,Bosendorfer,4,val,0.525000,0.576000,0.500000,0.108000,,augmented_from_real
+bosendorfer15_aug.jpg,Bosendorfer,4,test,0.480000,0.646000,0.480000,0.092000,,augmented_from_real
+bosendorfer16_aug.jpg,Bosendorfer,4,train,0.570000,0.413000,0.650000,0.278000,,augmented_from_real
+bosendorfer18_aug.jpg,Bosendorfer,4,train,0.507500,0.460000,0.645000,0.108000,,augmented_from_real
+bosendorfer19_aug.jpg,Bosendorfer,4,train,0.495000,0.445000,0.920000,0.202000,,augmented_from_real
+bosendorfer20_aug.jpg,Bosendorfer,4,val,0.217500,0.460000,0.235000,0.072000,second side logo clipped at right edge; visible fragment boxed,augmented_from_real
+bosendorfer20_aug.jpg,Bosendorfer,4,val,0.967500,0.815000,0.065000,0.070000,second side logo clipped at right edge; visible fragment boxed,augmented_from_real
+bosendorfer21_aug.jpg,Bosendorfer,4,test,0.460000,0.494000,0.630000,0.236000,,augmented_from_real
+bosendorfer_ai_01_grand_stage_aug.jpg,Bosendorfer,4,test,0.595000,0.555000,0.240000,0.090000,,augmented_from_ai
+bosendorfer_ai_02_left_white_aug.jpg,Bosendorfer,4,val,0.287500,0.577000,0.375000,0.214000,,augmented_from_ai
+bosendorfer_ai_03_macro_walnut_aug.jpg,Bosendorfer,4,test,0.527500,0.377000,0.925000,0.162000,,augmented_from_ai
+bosendorfer_ai_04_hands_black_aug.jpg,Bosendorfer,4,train,0.320000,0.411000,0.360000,0.170000,,augmented_from_ai
+bosendorfer18_aug2.jpg,Bosendorfer,4,train,0.487500,0.390000,0.725000,0.120000,,augmented_from_real
+bosendorfer_ai_03_macro_walnut_aug2.jpg,Bosendorfer,4,test,0.502500,0.451000,0.645000,0.114000,,augmented_from_ai
+bosendorfer10_aug2.jpg,Bosendorfer,4,train,0.287500,0.613000,0.475000,0.258000,,augmented_from_real
+fazioli01_clean.jpg,Fazioli,5,train,0.520000,0.340000,0.240000,0.108000,,real_photo_cleaned
+fazioli02_clean.jpg,Fazioli,5,train,0.497500,0.324000,0.265000,0.080000,,real_photo_cleaned
+fazioli04_clean.jpg,Fazioli,5,val,0.495000,0.301000,0.210000,0.066000,,real_photo_cleaned
+fazioli05_clean.jpg,Fazioli,5,train,0.762500,0.286000,0.355000,0.216000,,real_photo_cleaned
+fazioli06_clean.jpg,Fazioli,5,train,0.462500,0.360000,0.265000,0.128000,,real_photo_cleaned
+fazioli07_clean.jpg,Fazioli,5,test,0.555000,0.350000,0.630000,0.292000,,real_photo_cleaned
+fazioli08_clean.jpg,Fazioli,5,test,0.447500,0.375000,0.225000,0.110000,,real_photo_cleaned
+fazioli09_clean.jpg,Fazioli,5,val,0.505000,0.401000,0.340000,0.246000,,real_photo_cleaned
+fazioli10_clean.jpg,Fazioli,5,train,0.377500,0.790000,0.175000,0.068000,,real_photo_cleaned
+fazioli11_clean.jpg,Fazioli,5,train,0.487500,0.525000,0.225000,0.078000,,real_photo_cleaned
+fazioli12_clean.jpg,Fazioli,5,train,0.504500,0.480000,0.113000,0.090000,,real_photo_cleaned
+fazioli14_clean.jpg,Fazioli,5,train,0.752500,0.456000,0.125000,0.088000,,real_photo_cleaned
+fazioli15_clean.jpg,Fazioli,5,val,0.455000,0.487000,0.100000,0.078000,,real_photo_cleaned
+fazioli17_clean.jpg,Fazioli,5,train,0.047000,0.560500,0.064000,0.033000,,real_photo_cleaned
+fazioli17_clean.jpg,Fazioli,5,train,0.609000,0.595000,0.092000,0.054000,,real_photo_cleaned
+fazioli20_clean.jpg,Fazioli,5,val,0.270000,0.518000,0.040000,0.016000,tiny logo,real_photo_cleaned
+fazioli20_clean.jpg,Fazioli,5,val,0.485000,0.522000,0.060000,0.024000,,real_photo_cleaned
+fazioli21_clean.jpg,Fazioli,5,train,0.525000,0.737000,0.090000,0.038000,,real_photo_cleaned
+fazioli_ai_01_grand_stage.jpg,Fazioli,5,train,0.322500,0.592000,0.045000,0.020000,tiny logo,ai_generated
+fazioli_ai_02_left_white.jpg,Fazioli,5,val,0.497500,0.490000,0.125000,0.080000,,ai_generated
+fazioli_ai_03_macro_walnut.jpg,Fazioli,5,train,0.487500,0.522000,0.235000,0.080000,,ai_generated
+fazioli_ai_04_hands_black.jpg,Fazioli,5,train,0.530000,0.489000,0.120000,0.074000,,ai_generated
+fazioli01_aug.jpg,Fazioli,5,train,0.540000,0.238000,0.470000,0.220000,,augmented_from_real
+fazioli02_aug.jpg,Fazioli,5,train,0.467500,0.256000,0.435000,0.120000,,augmented_from_real
+fazioli04_aug.jpg,Fazioli,5,val,0.515000,0.272000,0.350000,0.104000,,augmented_from_real
+fazioli05_aug.jpg,Fazioli,5,train,0.740000,0.310000,0.400000,0.240000,,augmented_from_real
+fazioli06_aug.jpg,Fazioli,5,train,0.490000,0.395000,0.300000,0.150000,,augmented_from_real
+fazioli07_aug.jpg,Fazioli,5,test,0.550000,0.342000,0.850000,0.400000,,augmented_from_real
+fazioli08_aug.jpg,Fazioli,5,test,0.442500,0.262000,0.325000,0.160000,,augmented_from_real
+fazioli09_aug.jpg,Fazioli,5,val,0.462500,0.295000,0.525000,0.398000,,augmented_from_real
+fazioli10_aug.jpg,Fazioli,5,train,0.345000,0.658000,0.290000,0.108000,,augmented_from_real
+fazioli11_aug.jpg,Fazioli,5,train,0.450000,0.588000,0.360000,0.120000,,augmented_from_real
+fazioli12_aug.jpg,Fazioli,5,train,0.190000,0.512000,0.200000,0.152000,,augmented_from_real
+fazioli14_aug.jpg,Fazioli,5,train,0.817500,0.465000,0.185000,0.122000,,augmented_from_real
+fazioli15_aug.jpg,Fazioli,5,val,0.472500,0.480000,0.155000,0.132000,,augmented_from_real
+fazioli17_aug.jpg,Fazioli,5,train,0.575000,0.566000,0.110000,0.060000,,augmented_from_real
+fazioli20_aug.jpg,Fazioli,5,val,0.260000,0.502000,0.080000,0.036000,,augmented_from_real
+fazioli21_aug.jpg,Fazioli,5,train,0.585500,0.573500,0.139000,0.063000,,augmented_from_real
+fazioli_ai_01_grand_stage_aug.jpg,Fazioli,5,train,0.475000,0.600000,0.070000,0.032000,,augmented_from_ai
+fazioli_ai_02_left_white_aug.jpg,Fazioli,5,val,0.179500,0.530500,0.195000,0.125000,,augmented_from_ai
+fazioli_ai_03_macro_walnut_aug.jpg,Fazioli,5,train,0.500000,0.490000,0.340000,0.108000,,augmented_from_ai
+fazioli_ai_04_hands_black_aug.jpg,Fazioli,5,train,0.317500,0.445000,0.165000,0.114000,,augmented_from_ai
+fazioli01_aug2.jpg,Fazioli,5,train,0.407500,0.290000,0.555000,0.260000,,augmented_from_real
+fazioli02_aug2.jpg,Fazioli,5,train,0.420000,0.313000,0.530000,0.150000,,augmented_from_real
+fazioli05_aug2.jpg,Fazioli,5,train,0.680000,0.381000,0.480000,0.294000,,augmented_from_real
+fazioli07_aug2.jpg,Fazioli,5,test,0.560000,0.386000,0.880000,0.456000,,augmented_from_real
+fazioli09_aug2.jpg,Fazioli,5,val,0.387500,0.271000,0.645000,0.482000,,augmented_from_real
+fazioli11_aug2.jpg,Fazioli,5,train,0.400000,0.699000,0.430000,0.138000,,augmented_from_real
+fazioli14_aug2.jpg,Fazioli,5,train,0.860000,0.471000,0.220000,0.154000,,augmented_from_real
+fazioli_ai_02_left_white_aug2.jpg,Fazioli,5,val,0.255000,0.631000,0.250000,0.158000,,augmented_from_ai
+fazioli_ai_03_macro_walnut_aug2.jpg,Fazioli,5,train,0.407500,0.373000,0.425000,0.138000,,augmented_from_ai
+fazioli_ai_04_hands_black_aug2.jpg,Fazioli,5,train,0.165000,0.318000,0.210000,0.140000,,augmented_from_ai
+negative_001.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_002.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_003.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_004.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_005.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_006.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_007.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_008.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_009.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_010.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_011.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_012.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_013.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_014.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_015.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_016.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_017.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_018.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_019.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_020.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_021.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_022.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_023.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_024.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_025.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_026.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_027.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_028.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_029.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_030.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_031.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_032.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_033.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_034.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_035.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_036.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_037.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_038.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_039.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_040.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_041.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_042.jpg,negative,,train,,,,,no target logo; empty label file,real_photo
+negative_043.jpg,negative,,val,,,,,no target logo; empty label file,real_photo
+negative_044.jpg,negative,,val,,,,,no target logo; empty label file,real_photo
+negative_045.jpg,negative,,val,,,,,no target logo; empty label file,real_photo
+negative_046.jpg,negative,,val,,,,,no target logo; empty label file,real_photo
+negative_047.jpg,negative,,val,,,,,no target logo; empty label file,real_photo
+negative_048.jpg,negative,,val,,,,,no target logo; empty label file,real_photo
+negative_049.jpg,negative,,val,,,,,no target logo; empty label file,real_photo
+negative_050.jpg,negative,,val,,,,,no target logo; empty label file,real_photo
+negative_051.jpg,negative,,val,,,,,no target logo; empty label file,real_photo
+negative_052.jpg,negative,,test,,,,,no target logo; empty label file,real_photo
+negative_053.jpg,negative,,test,,,,,no target logo; empty label file,real_photo
+negative_054.jpg,negative,,test,,,,,no target logo; empty label file,real_photo
+negative_055.jpg,negative,,test,,,,,no target logo; empty label file,real_photo
+negative_056.jpg,negative,,test,,,,,no target logo; empty label file,real_photo
+negative_057.jpg,negative,,test,,,,,no target logo; empty label file,real_photo
+negative_058.jpg,negative,,test,,,,,no target logo; empty label file,real_photo
+negative_059.jpg,negative,,test,,,,,no target logo; empty label file,real_photo
+negative_060.jpg,negative,,test,,,,,no target logo; empty label file,real_photo
+casio_web_01.jpg,Casio,3,val,0.358500,0.387500,0.033000,0.015000,web addition v3; tiny logo,real_photo_web
+casio_web_02.jpg,Casio,3,train,0.154500,0.553000,0.033000,0.014000,web addition v3; tiny logo,real_photo_web
+casio_web_03.jpg,Casio,3,train,0.402500,0.559000,0.035000,0.012000,web addition v3; tiny logo,real_photo_web
+casio_web_04.jpg,Casio,3,train,0.437500,0.380000,0.085000,0.050000,web addition v3,real_photo_web
+casio_web_05.jpg,Casio,3,test,0.351500,0.427000,0.033000,0.018000,web addition v3; tiny logo,real_photo_web
+casio_web_06.jpg,Casio,3,train,0.380000,0.500000,0.110000,0.036000,web addition v3,real_photo_web
+casio_web_07.jpg,Casio,3,train,0.345000,0.650000,0.190000,0.066000,web addition v3,real_photo_web
+casio_web_07.jpg,Casio,3,train,0.535000,0.423500,0.110000,0.039000,web addition v3,real_photo_web
+casio_web_08.jpg,Casio,3,train,0.440000,0.375500,0.070000,0.027000,web addition v3,real_photo_web
+casio_web_09.jpg,Casio,3,train,0.232500,0.206000,0.085000,0.036000,web addition v3,real_photo_web
+casio_web_09.jpg,Casio,3,train,0.667500,0.219500,0.135000,0.051000,web addition v3,real_photo_web
+casio_web_10.jpg,Casio,3,train,0.537500,0.551000,0.065000,0.024000,web addition v3,real_photo_web
+casio_web_11.jpg,Casio,3,test,0.387500,0.836500,0.125000,0.045000,web addition v3,real_photo_web
+casio_web_12.jpg,Casio,3,train,0.135000,0.403000,0.110000,0.036000,web addition v3,real_photo_web
+casio_web_13.jpg,Casio,3,val,0.880000,0.752500,0.120000,0.045000,web addition v3,real_photo_web
+casio_web_14.jpg,Casio,3,train,0.685000,0.224500,0.100000,0.033000,web addition v3,real_photo_web
+fazioli_web_01.jpg,Fazioli,5,train,0.542000,0.761000,0.132000,0.054000,web addition v3,real_photo_web
+fazioli_web_02.jpg,Fazioli,5,val,0.732000,0.580000,0.112000,0.084000,web addition v3,real_photo_web
+fazioli_web_02.jpg,Fazioli,5,val,0.396000,0.304000,0.120000,0.080000,web addition v3,real_photo_web
+fazioli_web_03.jpg,Fazioli,5,train,0.505000,0.519000,0.066000,0.030000,web addition v3,real_photo_web
+fazioli_web_04.jpg,Fazioli,5,test,0.719000,0.629000,0.094000,0.042000,web addition v3,real_photo_web

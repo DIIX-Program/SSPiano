@@ -1,0 +1,2 @@
+method,stage,count,mean_ms,median_ms,std_ms,min_ms,max_ms
+YOLO (yolo_a_640_full),inference,46,19.404,20.751,3.199,11.995,24.266

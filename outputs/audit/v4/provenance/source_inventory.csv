@@ -1,0 +1,369 @@
+filename,split,source_type,source_group,inferred_original_candidate,provenance_status,evidence,confidence_level
+bosendorfer01_clean.jpg,train,real_photo_cleaned,,bosendorfer01_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer02_aug.jpg,train,augmented_from_real,,bosendorfer02_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer02' -> bosendorfer02_clean.jpg (SSIM=0.2385, ORB_inliers=345)",HIGH
+bosendorfer02_clean.jpg,train,real_photo_cleaned,,bosendorfer02_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer04_aug.jpg,train,augmented_from_real,,bosendorfer04_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer04' -> bosendorfer04_clean.jpg (SSIM=0.4976, ORB_inliers=494)",HIGH
+bosendorfer04_clean.jpg,train,real_photo_cleaned,,bosendorfer04_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer05_aug.jpg,train,augmented_from_real,,bosendorfer05_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer05' -> bosendorfer05_clean.jpg (SSIM=0.3041, ORB_inliers=460)",HIGH
+bosendorfer05_clean.jpg,train,real_photo_cleaned,,bosendorfer05_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer06_aug.jpg,train,augmented_from_real,,bosendorfer06_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer06' -> bosendorfer06_clean.jpg (SSIM=0.4325, ORB_inliers=507)",HIGH
+bosendorfer06_clean.jpg,train,real_photo_cleaned,,bosendorfer06_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer07_aug.jpg,train,augmented_from_real,,bosendorfer07_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer07' -> bosendorfer07_clean.jpg (SSIM=0.31, ORB_inliers=843)",HIGH
+bosendorfer07_clean.jpg,train,real_photo_cleaned,,bosendorfer07_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer08_aug.jpg,train,augmented_from_real,,bosendorfer08_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer08' -> bosendorfer08_clean.jpg (SSIM=0.1863, ORB_inliers=419)",HIGH
+bosendorfer08_clean.jpg,train,real_photo_cleaned,,bosendorfer08_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer10_aug.jpg,train,augmented_from_real,,bosendorfer10_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer10' -> bosendorfer10_clean.jpg (SSIM=0.2103, ORB_inliers=466)",HIGH
+bosendorfer10_aug2.jpg,train,augmented_from_real,,bosendorfer10_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer10' -> bosendorfer10_clean.jpg (SSIM=0.1966, ORB_inliers=747)",HIGH
+bosendorfer10_clean.jpg,train,real_photo_cleaned,,bosendorfer10_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer11_aug.jpg,train,augmented_from_real,,bosendorfer11_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer11' -> bosendorfer11_clean.jpg (SSIM=0.3968, ORB_inliers=310)",HIGH
+bosendorfer11_clean.jpg,train,real_photo_cleaned,,bosendorfer11_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer12_aug.jpg,train,augmented_from_real,,bosendorfer12_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer12' -> bosendorfer12_clean.jpg (SSIM=0.3229, ORB_inliers=311)",HIGH
+bosendorfer12_clean.jpg,train,real_photo_cleaned,,bosendorfer12_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer13_aug.jpg,train,augmented_from_real,,bosendorfer13_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer13' -> bosendorfer13_clean.jpg (SSIM=0.3116, ORB_inliers=412)",HIGH
+bosendorfer13_clean.jpg,train,real_photo_cleaned,,bosendorfer13_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer16_aug.jpg,train,augmented_from_real,,bosendorfer16_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer16' -> bosendorfer16_clean.jpg (SSIM=0.4997, ORB_inliers=576)",HIGH
+bosendorfer16_clean.jpg,train,real_photo_cleaned,,bosendorfer16_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer18_aug.jpg,train,augmented_from_real,,bosendorfer18_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer18' -> bosendorfer18_clean.jpg (SSIM=0.4903, ORB_inliers=752)",HIGH
+bosendorfer18_aug2.jpg,train,augmented_from_real,,bosendorfer18_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer18' -> bosendorfer18_clean.jpg (SSIM=0.493, ORB_inliers=417)",HIGH
+bosendorfer18_clean.jpg,train,real_photo_cleaned,,bosendorfer18_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer19_aug.jpg,train,augmented_from_real,,bosendorfer19_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer19' -> bosendorfer19_clean.jpg (SSIM=0.5135, ORB_inliers=841)",HIGH
+bosendorfer19_clean.jpg,train,real_photo_cleaned,,bosendorfer19_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer_ai_04_hands_black.jpg,train,ai_generated,bosendorfer_ai_04_hands_black,bosendorfer_ai_04_hands_black.jpg,CONFIRMED,ai_generated_report.csv (source_group=bosendorfer_ai_04_hands_black),HIGH
+bosendorfer_ai_04_hands_black_aug.jpg,train,augmented_from_ai,bosendorfer_ai_04_hands_black,bosendorfer_ai_04_hands_black.jpg,CONFIRMED,ai_generated_report.csv source_detail='bosendorfer_ai_04_hands_black' -> bosendorfer_ai_04_hands_black.jpg,HIGH
+casio1_aug1.jpg,train,augmented_from_real,,casio1_clean.jpg,CONFIRMED,"Filename stem 'casio1' -> casio1_clean.jpg (SSIM=0.2183, ORB_inliers=163)",HIGH
+casio1_aug2.jpg,train,augmented_from_real,,casio1_clean.jpg,CONFIRMED,"Filename stem 'casio1' -> casio1_clean.jpg (SSIM=0.2146, ORB_inliers=83)",HIGH
+casio1_aug3.jpg,train,augmented_from_real,,casio1_clean.jpg,CONFIRMED,"Filename stem 'casio1' -> casio1_clean.jpg (SSIM=0.2743, ORB_inliers=22)",HIGH
+casio1_clean.jpg,train,real_photo_cleaned,,casio1_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+casio2_aug1.jpg,train,augmented_from_real,,casio2_clean.jpg,CONFIRMED,"Filename stem 'casio2' -> casio2_clean.jpg (SSIM=0.233, ORB_inliers=31)",HIGH
+casio2_aug2.jpg,train,augmented_from_real,,casio2_clean.jpg,CONFIRMED,"Filename stem 'casio2' -> casio2_clean.jpg (SSIM=0.2351, ORB_inliers=32)",HIGH
+casio2_aug3.jpg,train,augmented_from_real,,casio2_clean.jpg,PROBABLE,"Filename stem 'casio2' -> casio2_clean.jpg (weak/transformed visual match: SSIM=0.3422, ORB_inliers=7)",MEDIUM
+casio2_clean.jpg,train,real_photo_cleaned,,casio2_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+casio6_aug1.jpg,train,augmented_from_real,,casio6_clean.jpg,CONFIRMED,"Filename stem 'casio6' -> casio6_clean.jpg (SSIM=0.4003, ORB_inliers=366)",HIGH
+casio6_aug2.jpg,train,augmented_from_real,,casio6_clean.jpg,CONFIRMED,"Filename stem 'casio6' -> casio6_clean.jpg (SSIM=0.3213, ORB_inliers=233)",HIGH
+casio6_aug3.jpg,train,augmented_from_real,,casio6_clean.jpg,CONFIRMED,"Filename stem 'casio6' -> casio6_clean.jpg (SSIM=0.2827, ORB_inliers=108)",HIGH
+casio6_clean.jpg,train,real_photo_cleaned,,casio6_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+casio8_aug1.jpg,train,augmented_from_real,,casio8_clean.jpg,CONFIRMED,"Filename stem 'casio8' -> casio8_clean.jpg (SSIM=0.2472, ORB_inliers=116)",HIGH
+casio8_aug2.jpg,train,augmented_from_real,,casio8_clean.jpg,CONFIRMED,"Filename stem 'casio8' -> casio8_clean.jpg (SSIM=0.2171, ORB_inliers=77)",HIGH
+casio8_aug3.jpg,train,augmented_from_real,,casio8_clean.jpg,CONFIRMED,"Filename stem 'casio8' -> casio8_clean.jpg (SSIM=0.2318, ORB_inliers=61)",HIGH
+casio8_clean.jpg,train,real_photo_cleaned,,casio8_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+casio_ai_01_front_white.jpg,train,ai_generated,casio_ai_01_front_white,casio_ai_01_front_white.jpg,CONFIRMED,ai_generated_report.csv (source_group=casio_ai_01_front_white),HIGH
+casio_ai_01_front_white_aug1.jpg,train,augmented_from_ai,casio_ai_01_front_white,casio_ai_01_front_white.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_01_front_white' -> casio_ai_01_front_white.jpg,HIGH
+casio_ai_01_front_white_aug2.jpg,train,augmented_from_ai,casio_ai_01_front_white,casio_ai_01_front_white.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_01_front_white' -> casio_ai_01_front_white.jpg,HIGH
+casio_ai_01_front_white_aug3.jpg,train,augmented_from_ai,casio_ai_01_front_white,casio_ai_01_front_white.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_01_front_white' -> casio_ai_01_front_white.jpg,HIGH
+casio_ai_03_macro_black.jpg,train,ai_generated,casio_ai_03_macro_black,casio_ai_03_macro_black.jpg,CONFIRMED,ai_generated_report.csv (source_group=casio_ai_03_macro_black),HIGH
+casio_ai_03_macro_black_aug1.jpg,train,augmented_from_ai,casio_ai_03_macro_black,casio_ai_03_macro_black.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_03_macro_black' -> casio_ai_03_macro_black.jpg,HIGH
+casio_ai_03_macro_black_aug2.jpg,train,augmented_from_ai,casio_ai_03_macro_black,casio_ai_03_macro_black.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_03_macro_black' -> casio_ai_03_macro_black.jpg,HIGH
+casio_ai_03_macro_black_aug3.jpg,train,augmented_from_ai,casio_ai_03_macro_black,casio_ai_03_macro_black.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_03_macro_black' -> casio_ai_03_macro_black.jpg,HIGH
+casio_ai_03_macro_black_aug4.jpg,train,augmented_from_ai,casio_ai_03_macro_black,casio_ai_03_macro_black.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_03_macro_black' -> casio_ai_03_macro_black.jpg,HIGH
+casio_ai_04_hands_cream.jpg,train,ai_generated,casio_ai_04_hands_cream,casio_ai_04_hands_cream.jpg,CONFIRMED,ai_generated_report.csv (source_group=casio_ai_04_hands_cream),HIGH
+casio_ai_04_hands_cream_aug1.jpg,train,augmented_from_ai,casio_ai_04_hands_cream,casio_ai_04_hands_cream.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_04_hands_cream' -> casio_ai_04_hands_cream.jpg,HIGH
+casio_ai_04_hands_cream_aug2.jpg,train,augmented_from_ai,casio_ai_04_hands_cream,casio_ai_04_hands_cream.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_04_hands_cream' -> casio_ai_04_hands_cream.jpg,HIGH
+casio_ai_04_hands_cream_aug3.jpg,train,augmented_from_ai,casio_ai_04_hands_cream,casio_ai_04_hands_cream.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_04_hands_cream' -> casio_ai_04_hands_cream.jpg,HIGH
+casio_web_02.jpg,train,real_photo_web,,casio_web_02.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY 2.0')",HIGH
+casio_web_03.jpg,train,real_photo_web,,casio_web_03.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY 2.0')",HIGH
+casio_web_04.jpg,train,real_photo_web,,casio_web_04.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY-SA 2.0')",HIGH
+casio_web_06.jpg,train,real_photo_web,,casio_web_06.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY-SA 2.0')",HIGH
+casio_web_07.jpg,train,real_photo_web,,casio_web_07.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY 2.0')",HIGH
+casio_web_08.jpg,train,real_photo_web,,casio_web_08.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY-SA 4.0')",HIGH
+casio_web_09.jpg,train,real_photo_web,,casio_web_09.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC0')",HIGH
+casio_web_10.jpg,train,real_photo_web,,casio_web_10.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY-SA 2.0')",HIGH
+casio_web_12.jpg,train,real_photo_web,,casio_web_12.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY-SA 2.0')",HIGH
+casio_web_14.jpg,train,real_photo_web,,casio_web_14.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY-SA 4.0')",HIGH
+fazioli01_aug.jpg,train,augmented_from_real,,fazioli01_clean.jpg,CONFIRMED,"Filename stem 'fazioli01' -> fazioli01_clean.jpg (SSIM=0.2795, ORB_inliers=213)",HIGH
+fazioli01_aug2.jpg,train,augmented_from_real,,fazioli01_clean.jpg,CONFIRMED,"Filename stem 'fazioli01' -> fazioli01_clean.jpg (SSIM=0.2463, ORB_inliers=128)",HIGH
+fazioli01_clean.jpg,train,real_photo_cleaned,,fazioli01_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli02_aug.jpg,train,augmented_from_real,,fazioli02_clean.jpg,CONFIRMED,"Filename stem 'fazioli02' -> fazioli02_clean.jpg (SSIM=0.2192, ORB_inliers=193)",HIGH
+fazioli02_aug2.jpg,train,augmented_from_real,,fazioli02_clean.jpg,CONFIRMED,"Filename stem 'fazioli02' -> fazioli02_clean.jpg (SSIM=0.193, ORB_inliers=76)",HIGH
+fazioli02_clean.jpg,train,real_photo_cleaned,,fazioli02_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli05_aug.jpg,train,augmented_from_real,,fazioli05_clean.jpg,CONFIRMED,"Filename stem 'fazioli05' -> fazioli05_clean.jpg (SSIM=0.1654, ORB_inliers=440)",HIGH
+fazioli05_aug2.jpg,train,augmented_from_real,,fazioli05_clean.jpg,CONFIRMED,"Filename stem 'fazioli05' -> fazioli05_clean.jpg (SSIM=0.1628, ORB_inliers=272)",HIGH
+fazioli05_clean.jpg,train,real_photo_cleaned,,fazioli05_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli06_aug.jpg,train,augmented_from_real,,fazioli06_clean.jpg,CONFIRMED,"Filename stem 'fazioli06' -> fazioli06_clean.jpg (SSIM=0.3033, ORB_inliers=425)",HIGH
+fazioli06_clean.jpg,train,real_photo_cleaned,,fazioli06_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli10_aug.jpg,train,augmented_from_real,,fazioli10_clean.jpg,CONFIRMED,"Filename stem 'fazioli10' -> fazioli10_clean.jpg (SSIM=0.1299, ORB_inliers=220)",HIGH
+fazioli10_clean.jpg,train,real_photo_cleaned,,fazioli10_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli11_aug.jpg,train,augmented_from_real,,fazioli11_clean.jpg,CONFIRMED,"Filename stem 'fazioli11' -> fazioli11_clean.jpg (SSIM=0.1618, ORB_inliers=185)",HIGH
+fazioli11_aug2.jpg,train,augmented_from_real,,fazioli11_clean.jpg,CONFIRMED,"Filename stem 'fazioli11' -> fazioli11_clean.jpg (SSIM=0.2088, ORB_inliers=66)",HIGH
+fazioli11_clean.jpg,train,real_photo_cleaned,,fazioli11_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli12_aug.jpg,train,augmented_from_real,,fazioli12_clean.jpg,CONFIRMED,"Filename stem 'fazioli12' -> fazioli12_clean.jpg (SSIM=0.2265, ORB_inliers=149)",HIGH
+fazioli12_clean.jpg,train,real_photo_cleaned,,fazioli12_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli14_aug.jpg,train,augmented_from_real,,fazioli14_clean.jpg,CONFIRMED,"Filename stem 'fazioli14' -> fazioli14_clean.jpg (SSIM=0.3631, ORB_inliers=288)",HIGH
+fazioli14_aug2.jpg,train,augmented_from_real,,fazioli14_clean.jpg,CONFIRMED,"Filename stem 'fazioli14' -> fazioli14_clean.jpg (SSIM=0.2891, ORB_inliers=244)",HIGH
+fazioli14_clean.jpg,train,real_photo_cleaned,,fazioli14_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli17_aug.jpg,train,augmented_from_real,,fazioli17_clean.jpg,CONFIRMED,"Filename stem 'fazioli17' -> fazioli17_clean.jpg (SSIM=0.484, ORB_inliers=465)",HIGH
+fazioli17_clean.jpg,train,real_photo_cleaned,,fazioli17_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli21_aug.jpg,train,augmented_from_real,,fazioli21_clean.jpg,CONFIRMED,"Filename stem 'fazioli21' -> fazioli21_clean.jpg (SSIM=0.3157, ORB_inliers=242)",HIGH
+fazioli21_clean.jpg,train,real_photo_cleaned,,fazioli21_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli_ai_01_grand_stage.jpg,train,ai_generated,fazioli_ai_01_grand_stage,fazioli_ai_01_grand_stage.jpg,CONFIRMED,ai_generated_report.csv (source_group=fazioli_ai_01_grand_stage),HIGH
+fazioli_ai_01_grand_stage_aug.jpg,train,augmented_from_ai,fazioli_ai_01_grand_stage,fazioli_ai_01_grand_stage.jpg,CONFIRMED,ai_generated_report.csv source_detail='fazioli_ai_01_grand_stage' -> fazioli_ai_01_grand_stage.jpg,HIGH
+fazioli_ai_03_macro_walnut.jpg,train,ai_generated,fazioli_ai_03_macro_walnut,fazioli_ai_03_macro_walnut.jpg,CONFIRMED,ai_generated_report.csv (source_group=fazioli_ai_03_macro_walnut),HIGH
+fazioli_ai_03_macro_walnut_aug.jpg,train,augmented_from_ai,fazioli_ai_03_macro_walnut,fazioli_ai_03_macro_walnut.jpg,CONFIRMED,ai_generated_report.csv source_detail='fazioli_ai_03_macro_walnut' -> fazioli_ai_03_macro_walnut.jpg,HIGH
+fazioli_ai_03_macro_walnut_aug2.jpg,train,augmented_from_ai,fazioli_ai_03_macro_walnut,fazioli_ai_03_macro_walnut.jpg,CONFIRMED,ai_generated_report.csv source_detail='fazioli_ai_03_macro_walnut' -> fazioli_ai_03_macro_walnut.jpg,HIGH
+fazioli_ai_04_hands_black.jpg,train,ai_generated,fazioli_ai_04_hands_black,fazioli_ai_04_hands_black.jpg,CONFIRMED,ai_generated_report.csv (source_group=fazioli_ai_04_hands_black),HIGH
+fazioli_ai_04_hands_black_aug.jpg,train,augmented_from_ai,fazioli_ai_04_hands_black,fazioli_ai_04_hands_black.jpg,CONFIRMED,ai_generated_report.csv source_detail='fazioli_ai_04_hands_black' -> fazioli_ai_04_hands_black.jpg,HIGH
+fazioli_ai_04_hands_black_aug2.jpg,train,augmented_from_ai,fazioli_ai_04_hands_black,fazioli_ai_04_hands_black.jpg,CONFIRMED,ai_generated_report.csv source_detail='fazioli_ai_04_hands_black' -> fazioli_ai_04_hands_black.jpg,HIGH
+fazioli_web_01.jpg,train,real_photo_web,,fazioli_web_01.jpg,CONFIRMED,"web_additions_report.csv (brand='Fazioli', license='CC BY-SA 3.0')",HIGH
+fazioli_web_03.jpg,train,real_photo_web,,fazioli_web_03.jpg,CONFIRMED,"web_additions_report.csv (brand='Fazioli', license='CC BY-SA 4.0')",HIGH
+kawai11_clean.jpg,train,real_photo_cleaned,,kawai11_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai12_clean.jpg,train,real_photo_cleaned,,kawai12_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai13_aug.jpg,train,augmented_from_real,,kawai13_clean.jpg,CONFIRMED,"Filename stem 'kawai13' -> kawai13_clean.jpg (SSIM=0.5015, ORB_inliers=313)",HIGH
+kawai13_clean.jpg,train,real_photo_cleaned,,kawai13_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai16_aug.jpg,train,augmented_from_real,,kawai16_clean.jpg,CONFIRMED,"Filename stem 'kawai16' -> kawai16_clean.jpg (SSIM=0.3466, ORB_inliers=303)",HIGH
+kawai16_clean.jpg,train,real_photo_cleaned,,kawai16_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai19_aug.jpg,train,augmented_from_real,,kawai19_clean.jpg,CONFIRMED,"Filename stem 'kawai19' -> kawai19_clean.jpg (SSIM=0.3402, ORB_inliers=486)",HIGH
+kawai19_clean.jpg,train,real_photo_cleaned,,kawai19_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai20_clean.jpg,train,real_photo_cleaned,,kawai20_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai22_clean.jpg,train,real_photo_cleaned,,kawai22_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai26_clean.jpg,train,real_photo_cleaned,,kawai26_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai27_aug.jpg,train,augmented_from_real,,kawai27_clean.jpg,CONFIRMED,"Filename stem 'kawai27' -> kawai27_clean.jpg (SSIM=0.2528, ORB_inliers=160)",HIGH
+kawai27_clean.jpg,train,real_photo_cleaned,,kawai27_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai28_clean.jpg,train,real_photo_cleaned,,kawai28_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai2_aug.jpg,train,augmented_from_real,,kawai2_clean.jpg,CONFIRMED,"Filename stem 'kawai2' -> kawai2_clean.jpg (SSIM=0.1875, ORB_inliers=334)",HIGH
+kawai2_clean.jpg,train,real_photo_cleaned,,kawai2_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai3_aug.jpg,train,augmented_from_real,,kawai3_clean.jpg,CONFIRMED,"Filename stem 'kawai3' -> kawai3_clean.jpg (SSIM=0.1305, ORB_inliers=499)",HIGH
+kawai3_clean.jpg,train,real_photo_cleaned,,kawai3_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai5_aug.jpg,train,augmented_from_real,,kawai5_clean.jpg,CONFIRMED,"Filename stem 'kawai5' -> kawai5_clean.jpg (SSIM=0.1723, ORB_inliers=509)",HIGH
+kawai5_clean.jpg,train,real_photo_cleaned,,kawai5_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai5b_aug.jpg,train,augmented_from_real,,kawai5b_clean.jpg,CONFIRMED,"Filename stem 'kawai5b' -> kawai5b_clean.jpg (SSIM=0.2844, ORB_inliers=276)",HIGH
+kawai5b_clean.jpg,train,real_photo_cleaned,,kawai5b_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai6_aug.jpg,train,augmented_from_real,,kawai6_clean.jpg,CONFIRMED,"Filename stem 'kawai6' -> kawai6_clean.jpg (SSIM=0.2066, ORB_inliers=274)",HIGH
+kawai6_clean.jpg,train,real_photo_cleaned,,kawai6_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai7_aug.jpg,train,augmented_from_real,,kawai7_clean.jpg,CONFIRMED,"Filename stem 'kawai7' -> kawai7_clean.jpg (SSIM=0.1602, ORB_inliers=395)",HIGH
+kawai7_clean.jpg,train,real_photo_cleaned,,kawai7_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai8_aug.jpg,train,augmented_from_real,,kawai8_clean.jpg,CONFIRMED,"Filename stem 'kawai8' -> kawai8_clean.jpg (SSIM=0.2242, ORB_inliers=403)",HIGH
+kawai8_clean.jpg,train,real_photo_cleaned,,kawai8_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai9_aug.jpg,train,augmented_from_real,,kawai9_clean.jpg,CONFIRMED,"Filename stem 'kawai9' -> kawai9_clean.jpg (SSIM=0.2666, ORB_inliers=402)",HIGH
+kawai9_clean.jpg,train,real_photo_cleaned,,kawai9_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai_ai_01_front_black.jpg,train,ai_generated,kawai_ai_01_front_black,kawai_ai_01_front_black.jpg,CONFIRMED,ai_generated_report.csv (source_group=kawai_ai_01_front_black),HIGH
+kawai_ai_04_hands_cream.jpg,train,ai_generated,kawai_ai_04_hands_cream,kawai_ai_04_hands_cream.jpg,CONFIRMED,ai_generated_report.csv (source_group=kawai_ai_04_hands_cream),HIGH
+kawai_clean.jpg,train,real_photo_cleaned,,kawai_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+negative_001.jpg,train,real_photo,,negative_001.jpg,CONFIRMED,"negatives_report.csv (scene='choir singing church', license='CC BY 4.0')",HIGH
+negative_002.jpg,train,real_photo,,negative_002.jpg,CONFIRMED,"negatives_report.csv (scene='hands playing piano keys', license='No restrictions')",HIGH
+negative_003.jpg,train,real_photo,,negative_003.jpg,CONFIRMED,"negatives_report.csv (scene='street cafe exterior', license='CC BY-SA 4.0')",HIGH
+negative_004.jpg,train,real_photo,,negative_004.jpg,CONFIRMED,"negatives_report.csv (scene='piano strings interior', license='CC BY-SA 4.0')",HIGH
+negative_005.jpg,train,real_photo,,negative_005.jpg,CONFIRMED,"negatives_report.csv (scene='piano strings interior', license='Public domain')",HIGH
+negative_006.jpg,train,real_photo,,negative_006.jpg,CONFIRMED,"negatives_report.csv (scene='synthesizer keyboard close up', license='CC BY-SA 4.0')",HIGH
+negative_007.jpg,train,real_photo,,negative_007.jpg,CONFIRMED,"negatives_report.csv (scene='street cafe exterior', license='CC BY 2.0')",HIGH
+negative_008.jpg,train,real_photo,,negative_008.jpg,CONFIRMED,"negatives_report.csv (scene='bedroom interior window', license='CC BY-SA 4.0')",HIGH
+negative_009.jpg,train,real_photo,,negative_009.jpg,CONFIRMED,"negatives_report.csv (scene='cello orchestra', license='CC0')",HIGH
+negative_010.jpg,train,real_photo,,negative_010.jpg,CONFIRMED,"negatives_report.csv (scene='synthesizer keyboard close up', license='CC BY 2.0')",HIGH
+negative_011.jpg,train,real_photo,,negative_011.jpg,CONFIRMED,"negatives_report.csv (scene='hands playing piano keys', license='CC BY-SA 4.0')",HIGH
+negative_012.jpg,train,real_photo,,negative_012.jpg,CONFIRMED,"negatives_report.csv (scene='choir singing church', license='CC BY-SA 2.0')",HIGH
+negative_013.jpg,train,real_photo,,negative_013.jpg,CONFIRMED,"negatives_report.csv (scene='sheet music piano stand', license='CC0')",HIGH
+negative_014.jpg,train,real_photo,,negative_014.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='No restrictions')",HIGH
+negative_015.jpg,train,real_photo,,negative_015.jpg,CONFIRMED,"negatives_report.csv (scene='sheet music piano stand', license='CC BY-SA 4.0')",HIGH
+negative_016.jpg,train,real_photo,,negative_016.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC0')",HIGH
+negative_017.jpg,train,real_photo,,negative_017.jpg,CONFIRMED,"negatives_report.csv (scene='grand piano back view', license='CC BY-SA 3.0')",HIGH
+negative_018.jpg,train,real_photo,,negative_018.jpg,CONFIRMED,"negatives_report.csv (scene='synthesizer keyboard close up', license='CC0')",HIGH
+negative_019.jpg,train,real_photo,,negative_019.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY-SA 4.0')",HIGH
+negative_020.jpg,train,real_photo,,negative_020.jpg,CONFIRMED,"negatives_report.csv (scene='grand piano back view', license='CC BY 2.0')",HIGH
+negative_021.jpg,train,real_photo,,negative_021.jpg,CONFIRMED,"negatives_report.csv (scene='sheet music piano stand', license='CC0')",HIGH
+negative_022.jpg,train,real_photo,,negative_022.jpg,CONFIRMED,"negatives_report.csv (scene='hands playing piano keys', license='CC0')",HIGH
+negative_023.jpg,train,real_photo,,negative_023.jpg,CONFIRMED,"negatives_report.csv (scene='bedroom interior window', license='CC0')",HIGH
+negative_024.jpg,train,real_photo,,negative_024.jpg,CONFIRMED,"negatives_report.csv (scene='synthesizer keyboard close up', license='CC0')",HIGH
+negative_025.jpg,train,real_photo,,negative_025.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY-SA 3.0')",HIGH
+negative_026.jpg,train,real_photo,,negative_026.jpg,CONFIRMED,"negatives_report.csv (scene='hands playing piano keys', license='No restrictions')",HIGH
+negative_027.jpg,train,real_photo,,negative_027.jpg,CONFIRMED,"negatives_report.csv (scene='grand piano back view', license='CC BY 2.0')",HIGH
+negative_028.jpg,train,real_photo,,negative_028.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY 2.0')",HIGH
+negative_029.jpg,train,real_photo,,negative_029.jpg,CONFIRMED,"negatives_report.csv (scene='sheet music piano stand', license='Public domain')",HIGH
+negative_030.jpg,train,real_photo,,negative_030.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY 2.0')",HIGH
+negative_031.jpg,train,real_photo,,negative_031.jpg,CONFIRMED,"negatives_report.csv (scene='piano strings interior', license='CC BY-SA 3.0')",HIGH
+negative_032.jpg,train,real_photo,,negative_032.jpg,CONFIRMED,"negatives_report.csv (scene='sheet music piano stand', license='CC BY 3.0')",HIGH
+negative_033.jpg,train,real_photo,,negative_033.jpg,CONFIRMED,"negatives_report.csv (scene='choir singing church', license='CC0')",HIGH
+negative_034.jpg,train,real_photo,,negative_034.jpg,CONFIRMED,"negatives_report.csv (scene='sheet music piano stand', license='Public domain')",HIGH
+negative_035.jpg,train,real_photo,,negative_035.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY-SA 4.0')",HIGH
+negative_036.jpg,train,real_photo,,negative_036.jpg,CONFIRMED,"negatives_report.csv (scene='piano strings interior', license='CC BY-SA 4.0')",HIGH
+negative_037.jpg,train,real_photo,,negative_037.jpg,CONFIRMED,"negatives_report.csv (scene='choir singing church', license='CC BY-SA 4.0')",HIGH
+negative_038.jpg,train,real_photo,,negative_038.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY 2.0')",HIGH
+negative_039.jpg,train,real_photo,,negative_039.jpg,CONFIRMED,"negatives_report.csv (scene='sheet music piano stand', license='CC BY-SA 4.0')",HIGH
+negative_040.jpg,train,real_photo,,negative_040.jpg,CONFIRMED,"negatives_report.csv (scene='street cafe exterior', license='CC BY 2.0')",HIGH
+negative_041.jpg,train,real_photo,,negative_041.jpg,CONFIRMED,"negatives_report.csv (scene='piano strings interior', license='CC BY-SA 4.0')",HIGH
+negative_042.jpg,train,real_photo,,negative_042.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY-SA 4.0')",HIGH
+roalnd12_aug.jpg,train,augmented_from_real,,roalnd12_clean.jpg,CONFIRMED,"Filename stem 'roalnd12' -> roalnd12_clean.jpg (SSIM=0.1447, ORB_inliers=412)",HIGH
+roalnd12_clean.jpg,train,real_photo_cleaned,,roalnd12_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+rolan19_clean.jpg,train,real_photo_cleaned,,rolan19_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland10_clean.jpg,train,real_photo_cleaned,,roland10_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland11_clean.jpg,train,real_photo_cleaned,,roland11_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland13_aug.jpg,train,augmented_from_real,,roland13_clean.jpg,CONFIRMED,"Filename stem 'roland13' -> roland13_clean.jpg (SSIM=0.1973, ORB_inliers=246)",HIGH
+roland13_clean.jpg,train,real_photo_cleaned,,roland13_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland14_clean.jpg,train,real_photo_cleaned,,roland14_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland16_aug.jpg,train,augmented_from_real,,roland16_clean.jpg,CONFIRMED,"Filename stem 'roland16' -> roland16_clean.jpg (SSIM=0.2517, ORB_inliers=349)",HIGH
+roland16_clean.jpg,train,real_photo_cleaned,,roland16_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland16b_aug.jpg,train,augmented_from_real,,roland16b_clean.jpg,CONFIRMED,"Filename stem 'roland16b' -> roland16b_clean.jpg (SSIM=0.1953, ORB_inliers=202)",HIGH
+roland16b_clean.jpg,train,real_photo_cleaned,,roland16b_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland17_aug.jpg,train,augmented_from_real,,roland17_clean.jpg,CONFIRMED,"Filename stem 'roland17' -> roland17_clean.jpg (SSIM=0.2853, ORB_inliers=245)",HIGH
+roland17_clean.jpg,train,real_photo_cleaned,,roland17_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland18_aug.jpg,train,augmented_from_real,,roland18_clean.jpg,CONFIRMED,"Filename stem 'roland18' -> roland18_clean.jpg (SSIM=0.2701, ORB_inliers=119)",HIGH
+roland18_clean.jpg,train,real_photo_cleaned,,roland18_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland1_aug.jpg,train,augmented_from_real,,roland1_clean.jpg,CONFIRMED,"Filename stem 'roland1' -> roland1_clean.jpg (SSIM=0.2377, ORB_inliers=233)",HIGH
+roland1_clean.jpg,train,real_photo_cleaned,,roland1_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland23_aug.jpg,train,augmented_from_real,,roland23_clean.jpg,CONFIRMED,"Filename stem 'roland23' -> roland23_clean.jpg (SSIM=0.1282, ORB_inliers=112)",HIGH
+roland23_clean.jpg,train,real_photo_cleaned,,roland23_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland26_aug.jpg,train,augmented_from_real,,roland26_clean.jpg,CONFIRMED,"Filename stem 'roland26' -> roland26_clean.jpg (SSIM=0.3311, ORB_inliers=157)",HIGH
+roland26_clean.jpg,train,real_photo_cleaned,,roland26_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland4_aug.jpg,train,augmented_from_real,,roland4_clean.jpg,CONFIRMED,"Filename stem 'roland4' -> roland4_clean.jpg (SSIM=0.2657, ORB_inliers=179)",HIGH
+roland4_clean.jpg,train,real_photo_cleaned,,roland4_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland5_clean.jpg,train,real_photo_cleaned,,roland5_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland6_aug.jpg,train,augmented_from_real,,roland6_clean.jpg,CONFIRMED,"Filename stem 'roland6' -> roland6_clean.jpg (SSIM=0.2545, ORB_inliers=82)",HIGH
+roland6_clean.jpg,train,real_photo_cleaned,,roland6_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland9_clean.jpg,train,real_photo_cleaned,,roland9_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland_ai_01_front_black.jpg,train,ai_generated,roland_ai_01_front_black,roland_ai_01_front_black.jpg,CONFIRMED,ai_generated_report.csv (source_group=roland_ai_01_front_black),HIGH
+roland_ai_02_left_white.jpg,train,ai_generated,roland_ai_02_left_white,roland_ai_02_left_white.jpg,CONFIRMED,ai_generated_report.csv (source_group=roland_ai_02_left_white),HIGH
+roland_ai_04_grand_black.jpg,train,ai_generated,roland_ai_04_grand_black,roland_ai_04_grand_black.jpg,CONFIRMED,ai_generated_report.csv (source_group=roland_ai_04_grand_black),HIGH
+roland_ai_05_macro_burgundy.jpg,train,ai_generated,roland_ai_05_macro_burgundy,roland_ai_05_macro_burgundy.jpg,CONFIRMED,ai_generated_report.csv (source_group=roland_ai_05_macro_burgundy),HIGH
+roland_ai_06_hands_white.jpg,train,ai_generated,roland_ai_06_hands_white,roland_ai_06_hands_white.jpg,CONFIRMED,ai_generated_report.csv (source_group=roland_ai_06_hands_white),HIGH
+roland_ai_07_side_cream.jpg,train,ai_generated,roland_ai_07_side_cream,roland_ai_07_side_cream.jpg,CONFIRMED,ai_generated_report.csv (source_group=roland_ai_07_side_cream),HIGH
+roland_ai_08_low_charcoal.jpg,train,ai_generated,roland_ai_08_low_charcoal,roland_ai_08_low_charcoal.jpg,CONFIRMED,ai_generated_report.csv (source_group=roland_ai_08_low_charcoal),HIGH
+yamaha11_aug.jpg,train,augmented_from_real,,yamaha11_clean.jpg,CONFIRMED,"Filename stem 'yamaha11' -> yamaha11_clean.jpg (SSIM=0.0694, ORB_inliers=532)",HIGH
+yamaha11_clean.jpg,train,real_photo_cleaned,,yamaha11_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha14_aug.jpg,train,augmented_from_real,,yamaha14_clean.jpg,CONFIRMED,"Filename stem 'yamaha14' -> yamaha14_clean.jpg (SSIM=0.1608, ORB_inliers=204)",HIGH
+yamaha14_clean.jpg,train,real_photo_cleaned,,yamaha14_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha16_aug.jpg,train,augmented_from_real,,yamaha16_clean.jpg,CONFIRMED,"Filename stem 'yamaha16' -> yamaha16_clean.jpg (SSIM=0.2759, ORB_inliers=29)",HIGH
+yamaha16_clean.jpg,train,real_photo_cleaned,,yamaha16_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha17_aug.jpg,train,augmented_from_real,,yamaha17_clean.jpg,CONFIRMED,"Filename stem 'yamaha17' -> yamaha17_clean.jpg (SSIM=0.3896, ORB_inliers=98)",HIGH
+yamaha17_clean.jpg,train,real_photo_cleaned,,yamaha17_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha18_aug.jpg,train,augmented_from_real,,yamaha18_clean.jpg,CONFIRMED,"Filename stem 'yamaha18' -> yamaha18_clean.jpg (SSIM=0.4351, ORB_inliers=335)",HIGH
+yamaha18_clean.jpg,train,real_photo_cleaned,,yamaha18_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha19_aug.jpg,train,augmented_from_real,,yamaha19_clean.jpg,CONFIRMED,"Filename stem 'yamaha19' -> yamaha19_clean.jpg (SSIM=0.2573, ORB_inliers=350)",HIGH
+yamaha19_clean.jpg,train,real_photo_cleaned,,yamaha19_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha1_aug.jpg,train,augmented_from_real,,yamaha1_clean.jpg,CONFIRMED,"Filename stem 'yamaha1' -> yamaha1_clean.jpg (SSIM=0.2153, ORB_inliers=316)",HIGH
+yamaha1_clean.jpg,train,real_photo_cleaned,,yamaha1_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha24_clean.jpg,train,real_photo_cleaned,,yamaha24_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha27_aug.jpg,train,augmented_from_real,,yamaha27_clean.jpg,CONFIRMED,"Filename stem 'yamaha27' -> yamaha27_clean.jpg (SSIM=0.2137, ORB_inliers=109)",HIGH
+yamaha27_clean.jpg,train,real_photo_cleaned,,yamaha27_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha28_aug.jpg,train,augmented_from_real,,yamaha28_clean.jpg,CONFIRMED,"Filename stem 'yamaha28' -> yamaha28_clean.jpg (SSIM=0.3126, ORB_inliers=85)",HIGH
+yamaha28_clean.jpg,train,real_photo_cleaned,,yamaha28_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha6_aug.jpg,train,augmented_from_real,,yamaha6_clean.jpg,CONFIRMED,"Filename stem 'yamaha6' -> yamaha6_clean.jpg (SSIM=0.2607, ORB_inliers=114)",HIGH
+yamaha6_clean.jpg,train,real_photo_cleaned,,yamaha6_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha7_aug.jpg,train,augmented_from_real,,yamaha7_clean.jpg,CONFIRMED,"Filename stem 'yamaha7' -> yamaha7_clean.jpg (SSIM=0.1776, ORB_inliers=476)",HIGH
+yamaha7_clean.jpg,train,real_photo_cleaned,,yamaha7_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha8_aug.jpg,train,augmented_from_real,,yamaha8_clean.jpg,CONFIRMED,"Filename stem 'yamaha8' -> yamaha8_clean.jpg (SSIM=0.1706, ORB_inliers=513)",HIGH
+yamaha8_clean.jpg,train,real_photo_cleaned,,yamaha8_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha_ai_01_front_white.jpg,train,ai_generated,yamaha_ai_01_front_white,yamaha_ai_01_front_white.jpg,CONFIRMED,ai_generated_report.csv (source_group=yamaha_ai_01_front_white),HIGH
+yamaha_ai_01_front_white_aug.jpg,train,augmented_from_ai,yamaha_ai_01_front_white,yamaha_ai_01_front_white.jpg,CONFIRMED,ai_generated_report.csv source_detail='yamaha_ai_01_front_white.jpg' -> yamaha_ai_01_front_white.jpg,HIGH
+yamaha_ai_03_macro_black.jpg,train,ai_generated,yamaha_ai_03_macro_black,yamaha_ai_03_macro_black.jpg,CONFIRMED,ai_generated_report.csv (source_group=yamaha_ai_03_macro_black),HIGH
+yamaha_ai_03_macro_black_aug.jpg,train,augmented_from_ai,yamaha_ai_03_macro_black,yamaha_ai_03_macro_black.jpg,CONFIRMED,ai_generated_report.csv source_detail='yamaha_ai_03_macro_black.jpg' -> yamaha_ai_03_macro_black.jpg,HIGH
+yamaha_ai_04_grand_stage.jpg,train,ai_generated,yamaha_ai_04_grand_stage,yamaha_ai_04_grand_stage.jpg,CONFIRMED,ai_generated_report.csv (source_group=yamaha_ai_04_grand_stage),HIGH
+yamaha_ai_04_grand_stage_aug.jpg,train,augmented_from_ai,yamaha_ai_04_grand_stage,yamaha_ai_04_grand_stage.jpg,CONFIRMED,ai_generated_report.csv source_detail='yamaha_ai_04_grand_stage.jpg' -> yamaha_ai_04_grand_stage.jpg,HIGH
+bosendorfer03_aug.jpg,val,augmented_from_real,,bosendorfer03_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer03' -> bosendorfer03_clean.jpg (SSIM=0.5582, ORB_inliers=357)",HIGH
+bosendorfer03_clean.jpg,val,real_photo_cleaned,,bosendorfer03_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer09_aug.jpg,val,augmented_from_real,,bosendorfer09_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer09' -> bosendorfer09_clean.jpg (SSIM=0.5314, ORB_inliers=282)",HIGH
+bosendorfer09_clean.jpg,val,real_photo_cleaned,,bosendorfer09_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer14_aug.jpg,val,augmented_from_real,,bosendorfer14_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer14' -> bosendorfer14_clean.jpg (SSIM=0.1936, ORB_inliers=342)",HIGH
+bosendorfer14_clean.jpg,val,real_photo_cleaned,,bosendorfer14_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer20_aug.jpg,val,augmented_from_real,,bosendorfer20_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer20' -> bosendorfer20_clean.jpg (SSIM=0.428, ORB_inliers=349)",HIGH
+bosendorfer20_clean.jpg,val,real_photo_cleaned,,bosendorfer20_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer_ai_02_left_white.jpg,val,ai_generated,bosendorfer_ai_02_left_white,bosendorfer_ai_02_left_white.jpg,CONFIRMED,ai_generated_report.csv (source_group=bosendorfer_ai_02_left_white),HIGH
+bosendorfer_ai_02_left_white_aug.jpg,val,augmented_from_ai,bosendorfer_ai_02_left_white,bosendorfer_ai_02_left_white.jpg,CONFIRMED,ai_generated_report.csv source_detail='bosendorfer_ai_02_left_white' -> bosendorfer_ai_02_left_white.jpg,HIGH
+casio7_aug1.jpg,val,augmented_from_real,,casio7_clean.jpg,CONFIRMED,"Filename stem 'casio7' -> casio7_clean.jpg (SSIM=0.3353, ORB_inliers=333)",HIGH
+casio7_aug2.jpg,val,augmented_from_real,,casio7_clean.jpg,CONFIRMED,"Filename stem 'casio7' -> casio7_clean.jpg (SSIM=0.2386, ORB_inliers=154)",HIGH
+casio7_aug3.jpg,val,augmented_from_real,,casio7_clean.jpg,CONFIRMED,"Filename stem 'casio7' -> casio7_clean.jpg (SSIM=0.2433, ORB_inliers=68)",HIGH
+casio7_clean.jpg,val,real_photo_cleaned,,casio7_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+casio9_aug1.jpg,val,augmented_from_real,,casio9_clean.jpg,CONFIRMED,"Filename stem 'casio9' -> casio9_clean.jpg (SSIM=0.3433, ORB_inliers=136)",HIGH
+casio9_aug2.jpg,val,augmented_from_real,,casio9_clean.jpg,CONFIRMED,"Filename stem 'casio9' -> casio9_clean.jpg (SSIM=0.3043, ORB_inliers=82)",HIGH
+casio9_aug3.jpg,val,augmented_from_real,,casio9_clean.jpg,CONFIRMED,"Filename stem 'casio9' -> casio9_clean.jpg (SSIM=0.2908, ORB_inliers=136)",HIGH
+casio9_clean.jpg,val,real_photo_cleaned,,casio9_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+casio_ai_02_left_walnut.jpg,val,ai_generated,casio_ai_02_left_walnut,casio_ai_02_left_walnut.jpg,CONFIRMED,ai_generated_report.csv (source_group=casio_ai_02_left_walnut),HIGH
+casio_ai_02_left_walnut_aug1.jpg,val,augmented_from_ai,casio_ai_02_left_walnut,casio_ai_02_left_walnut.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_02_left_walnut' -> casio_ai_02_left_walnut.jpg,HIGH
+casio_ai_02_left_walnut_aug2.jpg,val,augmented_from_ai,casio_ai_02_left_walnut,casio_ai_02_left_walnut.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_02_left_walnut' -> casio_ai_02_left_walnut.jpg,HIGH
+casio_ai_02_left_walnut_aug3.jpg,val,augmented_from_ai,casio_ai_02_left_walnut,casio_ai_02_left_walnut.jpg,CONFIRMED,ai_generated_report.csv source_detail='casio_ai_02_left_walnut' -> casio_ai_02_left_walnut.jpg,HIGH
+casio_web_01.jpg,val,real_photo_web,,casio_web_01.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY-SA 3.0')",HIGH
+casio_web_13.jpg,val,real_photo_web,,casio_web_13.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='Public domain')",HIGH
+fazioli04_aug.jpg,val,augmented_from_real,,fazioli04_clean.jpg,CONFIRMED,"Filename stem 'fazioli04' -> fazioli04_clean.jpg (SSIM=0.1653, ORB_inliers=179)",HIGH
+fazioli04_clean.jpg,val,real_photo_cleaned,,fazioli04_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli09_aug.jpg,val,augmented_from_real,,fazioli09_clean.jpg,CONFIRMED,"Filename stem 'fazioli09' -> fazioli09_clean.jpg (SSIM=0.1258, ORB_inliers=216)",HIGH
+fazioli09_aug2.jpg,val,augmented_from_real,,fazioli09_clean.jpg,CONFIRMED,"Filename stem 'fazioli09' -> fazioli09_clean.jpg (SSIM=0.1445, ORB_inliers=131)",HIGH
+fazioli09_clean.jpg,val,real_photo_cleaned,,fazioli09_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli15_aug.jpg,val,augmented_from_real,,fazioli15_clean.jpg,CONFIRMED,"Filename stem 'fazioli15' -> fazioli15_clean.jpg (SSIM=0.3849, ORB_inliers=276)",HIGH
+fazioli15_clean.jpg,val,real_photo_cleaned,,fazioli15_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli20_aug.jpg,val,augmented_from_real,,fazioli20_clean.jpg,CONFIRMED,"Filename stem 'fazioli20' -> fazioli20_clean.jpg (SSIM=0.4832, ORB_inliers=167)",HIGH
+fazioli20_clean.jpg,val,real_photo_cleaned,,fazioli20_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli_ai_02_left_white.jpg,val,ai_generated,fazioli_ai_02_left_white,fazioli_ai_02_left_white.jpg,CONFIRMED,ai_generated_report.csv (source_group=fazioli_ai_02_left_white),HIGH
+fazioli_ai_02_left_white_aug.jpg,val,augmented_from_ai,fazioli_ai_02_left_white,fazioli_ai_02_left_white.jpg,CONFIRMED,ai_generated_report.csv source_detail='fazioli_ai_02_left_white' -> fazioli_ai_02_left_white.jpg,HIGH
+fazioli_ai_02_left_white_aug2.jpg,val,augmented_from_ai,fazioli_ai_02_left_white,fazioli_ai_02_left_white.jpg,CONFIRMED,ai_generated_report.csv source_detail='fazioli_ai_02_left_white' -> fazioli_ai_02_left_white.jpg,HIGH
+fazioli_web_02.jpg,val,real_photo_web,,fazioli_web_02.jpg,CONFIRMED,"web_additions_report.csv (brand='Fazioli', license='CC BY-SA 3.0')",HIGH
+kawai10_aug.jpg,val,augmented_from_real,,kawai10_clean.jpg,CONFIRMED,"Filename stem 'kawai10' -> kawai10_clean.jpg (SSIM=0.4575, ORB_inliers=410)",HIGH
+kawai10_clean.jpg,val,real_photo_cleaned,,kawai10_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai17_aug.jpg,val,augmented_from_real,,kawai17_clean.jpg,CONFIRMED,"Filename stem 'kawai17' -> kawai17_clean.jpg (SSIM=0.3076, ORB_inliers=530)",HIGH
+kawai17_clean.jpg,val,real_photo_cleaned,,kawai17_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai24_clean.jpg,val,real_photo_cleaned,,kawai24_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai29_clean.jpg,val,real_photo_cleaned,,kawai29_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai4_aug.jpg,val,augmented_from_real,,kawai4_clean.jpg,CONFIRMED,"Filename stem 'kawai4' -> kawai4_clean.jpg (SSIM=0.1328, ORB_inliers=594)",HIGH
+kawai4_clean.jpg,val,real_photo_cleaned,,kawai4_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai_ai_02_right_white.jpg,val,ai_generated,kawai_ai_02_right_white,kawai_ai_02_right_white.jpg,CONFIRMED,ai_generated_report.csv (source_group=kawai_ai_02_right_white),HIGH
+negative_043.jpg,val,real_photo,,negative_043.jpg,CONFIRMED,"negatives_report.csv (scene='bedroom interior window', license='CC BY-SA 4.0')",HIGH
+negative_044.jpg,val,real_photo,,negative_044.jpg,CONFIRMED,"negatives_report.csv (scene='grand piano back view', license='CC BY-SA 3.0')",HIGH
+negative_045.jpg,val,real_photo,,negative_045.jpg,CONFIRMED,"negatives_report.csv (scene='sheet music piano stand', license='CC BY-SA 2.0')",HIGH
+negative_046.jpg,val,real_photo,,negative_046.jpg,CONFIRMED,"negatives_report.csv (scene='choir singing church', license='Public domain')",HIGH
+negative_047.jpg,val,real_photo,,negative_047.jpg,CONFIRMED,"negatives_report.csv (scene='hands playing piano keys', license='CC BY 4.0')",HIGH
+negative_048.jpg,val,real_photo,,negative_048.jpg,CONFIRMED,"negatives_report.csv (scene='cello orchestra', license='CC BY-SA 4.0')",HIGH
+negative_049.jpg,val,real_photo,,negative_049.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY 2.0')",HIGH
+negative_050.jpg,val,real_photo,,negative_050.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY 2.0')",HIGH
+negative_051.jpg,val,real_photo,,negative_051.jpg,CONFIRMED,"negatives_report.csv (scene='hands playing piano keys', license='CC0')",HIGH
+rolan21_clean.jpg,val,real_photo_cleaned,,rolan21_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland15_aug.jpg,val,augmented_from_real,,roland15_clean.jpg,CONFIRMED,"Filename stem 'roland15' -> roland15_clean.jpg (SSIM=0.1545, ORB_inliers=201)",HIGH
+roland15_clean.jpg,val,real_photo_cleaned,,roland15_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland22_aug.jpg,val,augmented_from_real,,roland22_clean.jpg,CONFIRMED,"Filename stem 'roland22' -> roland22_clean.jpg (SSIM=0.1985, ORB_inliers=118)",HIGH
+roland22_clean.jpg,val,real_photo_cleaned,,roland22_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland2_aug.jpg,val,augmented_from_real,,roland2_clean.jpg,CONFIRMED,"Filename stem 'roland2' -> roland2_clean.jpg (SSIM=0.2773, ORB_inliers=154)",HIGH
+roland2_clean.jpg,val,real_photo_cleaned,,roland2_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland8_aug.jpg,val,augmented_from_real,,roland8_clean.jpg,CONFIRMED,"Filename stem 'roland8' -> roland8_clean.jpg (SSIM=0.3338, ORB_inliers=127)",HIGH
+roland8_clean.jpg,val,real_photo_cleaned,,roland8_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland_ai_03_right_walnut.jpg,val,ai_generated,roland_ai_03_right_walnut,roland_ai_03_right_walnut.jpg,CONFIRMED,ai_generated_report.csv (source_group=roland_ai_03_right_walnut),HIGH
+yamaha13_aug.jpg,val,augmented_from_real,,yamaha13_clean.jpg,CONFIRMED,"Filename stem 'yamaha13' -> yamaha13_clean.jpg (SSIM=0.1436, ORB_inliers=389)",HIGH
+yamaha13_clean.jpg,val,real_photo_cleaned,,yamaha13_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha20_aug.jpg,val,augmented_from_real,,yamaha20_clean.jpg,CONFIRMED,"Filename stem 'yamaha20' -> yamaha20_clean.jpg (SSIM=0.1575, ORB_inliers=130)",HIGH
+yamaha20_clean.jpg,val,real_photo_cleaned,,yamaha20_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha26_aug.jpg,val,augmented_from_real,,yamaha26_clean.jpg,CONFIRMED,"Filename stem 'yamaha26' -> yamaha26_clean.jpg (SSIM=0.1471, ORB_inliers=96)",HIGH
+yamaha26_clean.jpg,val,real_photo_cleaned,,yamaha26_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha3_aug.jpg,val,augmented_from_real,,yamaha3_clean.jpg,CONFIRMED,"Filename stem 'yamaha3' -> yamaha3_clean.jpg (SSIM=0.1738, ORB_inliers=341)",HIGH
+yamaha3_clean.jpg,val,real_photo_cleaned,,yamaha3_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha_ai_02_left_walnut.jpg,val,ai_generated,yamaha_ai_02_left_walnut,yamaha_ai_02_left_walnut.jpg,CONFIRMED,ai_generated_report.csv (source_group=yamaha_ai_02_left_walnut),HIGH
+yamaha_ai_02_left_walnut_aug.jpg,val,augmented_from_ai,yamaha_ai_02_left_walnut,yamaha_ai_02_left_walnut.jpg,CONFIRMED,ai_generated_report.csv source_detail='yamaha_ai_02_left_walnut.jpg' -> yamaha_ai_02_left_walnut.jpg,HIGH
+bosendorfer15_aug.jpg,test,augmented_from_real,,bosendorfer15_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer15' -> bosendorfer15_clean.jpg (SSIM=0.1521, ORB_inliers=305)",HIGH
+bosendorfer15_clean.jpg,test,real_photo_cleaned,,bosendorfer15_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer21_aug.jpg,test,augmented_from_real,,bosendorfer21_clean.jpg,CONFIRMED,"Filename stem 'bosendorfer21' -> bosendorfer21_clean.jpg (SSIM=0.3036, ORB_inliers=190)",HIGH
+bosendorfer21_clean.jpg,test,real_photo_cleaned,,bosendorfer21_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+bosendorfer_ai_01_grand_stage.jpg,test,ai_generated,bosendorfer_ai_01_grand_stage,bosendorfer_ai_01_grand_stage.jpg,CONFIRMED,ai_generated_report.csv (source_group=bosendorfer_ai_01_grand_stage),HIGH
+bosendorfer_ai_01_grand_stage_aug.jpg,test,augmented_from_ai,bosendorfer_ai_01_grand_stage,bosendorfer_ai_01_grand_stage.jpg,CONFIRMED,ai_generated_report.csv source_detail='bosendorfer_ai_01_grand_stage' -> bosendorfer_ai_01_grand_stage.jpg,HIGH
+bosendorfer_ai_03_macro_walnut.jpg,test,ai_generated,bosendorfer_ai_03_macro_walnut,bosendorfer_ai_03_macro_walnut.jpg,CONFIRMED,ai_generated_report.csv (source_group=bosendorfer_ai_03_macro_walnut),HIGH
+bosendorfer_ai_03_macro_walnut_aug.jpg,test,augmented_from_ai,bosendorfer_ai_03_macro_walnut,bosendorfer_ai_03_macro_walnut.jpg,CONFIRMED,ai_generated_report.csv source_detail='bosendorfer_ai_03_macro_walnut' -> bosendorfer_ai_03_macro_walnut.jpg,HIGH
+bosendorfer_ai_03_macro_walnut_aug2.jpg,test,augmented_from_ai,bosendorfer_ai_03_macro_walnut,bosendorfer_ai_03_macro_walnut.jpg,CONFIRMED,ai_generated_report.csv source_detail='bosendorfer_ai_03_macro_walnut' -> bosendorfer_ai_03_macro_walnut.jpg,HIGH
+casio11_aug1.jpg,test,augmented_from_real,,casio11_clean.jpg,CONFIRMED,"Filename stem 'casio11' -> casio11_clean.jpg (SSIM=0.2295, ORB_inliers=209)",HIGH
+casio11_aug2.jpg,test,augmented_from_real,,casio11_clean.jpg,CONFIRMED,"Filename stem 'casio11' -> casio11_clean.jpg (SSIM=0.2396, ORB_inliers=129)",HIGH
+casio11_aug3.jpg,test,augmented_from_real,,casio11_clean.jpg,CONFIRMED,"Filename stem 'casio11' -> casio11_clean.jpg (SSIM=0.2593, ORB_inliers=76)",HIGH
+casio11_clean.jpg,test,real_photo_cleaned,,casio11_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+casio_web_05.jpg,test,real_photo_web,,casio_web_05.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY-SA 2.0')",HIGH
+casio_web_11.jpg,test,real_photo_web,,casio_web_11.jpg,CONFIRMED,"web_additions_report.csv (brand='Casio', license='CC BY 2.0')",HIGH
+fazioli07_aug.jpg,test,augmented_from_real,,fazioli07_clean.jpg,CONFIRMED,"Filename stem 'fazioli07' -> fazioli07_clean.jpg (SSIM=0.3985, ORB_inliers=191)",HIGH
+fazioli07_aug2.jpg,test,augmented_from_real,,fazioli07_clean.jpg,CONFIRMED,"Filename stem 'fazioli07' -> fazioli07_clean.jpg (SSIM=0.3881, ORB_inliers=122)",HIGH
+fazioli07_clean.jpg,test,real_photo_cleaned,,fazioli07_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli08_aug.jpg,test,augmented_from_real,,fazioli08_clean.jpg,CONFIRMED,"Filename stem 'fazioli08' -> fazioli08_clean.jpg (SSIM=0.3533, ORB_inliers=487)",HIGH
+fazioli08_clean.jpg,test,real_photo_cleaned,,fazioli08_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+fazioli_web_04.jpg,test,real_photo_web,,fazioli_web_04.jpg,CONFIRMED,"web_additions_report.csv (brand='Fazioli', license='CC BY-SA 4.0')",HIGH
+kawai1_clean.jpg,test,real_photo_cleaned,,kawai1_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai21_aug.jpg,test,augmented_from_real,,kawai21_clean.jpg,CONFIRMED,"Filename stem 'kawai21' -> kawai21_clean.jpg (SSIM=0.2039, ORB_inliers=268)",HIGH
+kawai21_clean.jpg,test,real_photo_cleaned,,kawai21_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai25_clean.jpg,test,real_photo_cleaned,,kawai25_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai30_aug.jpg,test,augmented_from_real,,kawai30_clean.jpg,CONFIRMED,"Filename stem 'kawai30' -> kawai30_clean.jpg (SSIM=0.3001, ORB_inliers=305)",HIGH
+kawai30_clean.jpg,test,real_photo_cleaned,,kawai30_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+kawai_ai_03_macro_walnut.jpg,test,ai_generated,kawai_ai_03_macro_walnut,kawai_ai_03_macro_walnut.jpg,CONFIRMED,ai_generated_report.csv (source_group=kawai_ai_03_macro_walnut),HIGH
+negative_052.jpg,test,real_photo,,negative_052.jpg,CONFIRMED,"negatives_report.csv (scene='bedroom interior window', license='CC BY 2.0')",HIGH
+negative_053.jpg,test,real_photo,,negative_053.jpg,CONFIRMED,"negatives_report.csv (scene='hands playing piano keys', license='CC BY 4.0')",HIGH
+negative_054.jpg,test,real_photo,,negative_054.jpg,CONFIRMED,"negatives_report.csv (scene='piano strings interior', license='CC BY-SA 4.0')",HIGH
+negative_055.jpg,test,real_photo,,negative_055.jpg,CONFIRMED,"negatives_report.csv (scene='piano strings interior', license='CC BY-SA 4.0')",HIGH
+negative_056.jpg,test,real_photo,,negative_056.jpg,CONFIRMED,"negatives_report.csv (scene='piano strings interior', license='CC BY 2.0')",HIGH
+negative_057.jpg,test,real_photo,,negative_057.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY-SA 4.0')",HIGH
+negative_058.jpg,test,real_photo,,negative_058.jpg,CONFIRMED,"negatives_report.csv (scene='grand piano back view', license='CC BY 2.0')",HIGH
+negative_059.jpg,test,real_photo,,negative_059.jpg,CONFIRMED,"negatives_report.csv (scene='hands playing piano keys', license='CC BY 2.0')",HIGH
+negative_060.jpg,test,real_photo,,negative_060.jpg,CONFIRMED,"negatives_report.csv (scene='living room interior sofa', license='CC BY 2.0')",HIGH
+roland20_clean.jpg,test,real_photo_cleaned,,roland20_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland24_clean.jpg,test,real_photo_cleaned,,roland24_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+roland3_aug.jpg,test,augmented_from_real,,roland3_clean.jpg,CONFIRMED,"Filename stem 'roland3' -> roland3_clean.jpg (SSIM=0.3059, ORB_inliers=208)",HIGH
+roland3_clean.jpg,test,real_photo_cleaned,,roland3_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha12_aug.jpg,test,augmented_from_real,,yamaha12_clean.jpg,CONFIRMED,"Filename stem 'yamaha12' -> yamaha12_clean.jpg (SSIM=0.1299, ORB_inliers=255)",HIGH
+yamaha12_clean.jpg,test,real_photo_cleaned,,yamaha12_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha4_aug.jpg,test,augmented_from_real,,yamaha4_clean.jpg,CONFIRMED,"Filename stem 'yamaha4' -> yamaha4_clean.jpg (SSIM=0.1211, ORB_inliers=447)",HIGH
+yamaha4_clean.jpg,test,real_photo_cleaned,,yamaha4_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH
+yamaha9_aug.jpg,test,augmented_from_real,,yamaha9_clean.jpg,CONFIRMED,"Filename stem 'yamaha9' -> yamaha9_clean.jpg (SSIM=0.2449, ORB_inliers=496)",HIGH
+yamaha9_clean.jpg,test,real_photo_cleaned,,yamaha9_clean.jpg,CONFIRMED,Original cleaned real photograph (annotation_report.csv),HIGH

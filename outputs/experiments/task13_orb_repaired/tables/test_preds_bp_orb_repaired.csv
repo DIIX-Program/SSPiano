@@ -1,0 +1,7 @@
+filename,brand,class_id,score,inliers,template,bbox_xyxy
+casio11_aug3.jpg,Casio,3,19.3519,19,casio_logo_04.jpg@0.35,"[580.99, 344.09, 752.35, 389.64]"
+fazioli07_clean.jpg,Bosendorfer,4,16.1951,16,bosendorfer_logo_03.jpg@0.55,"[0.0, 659.0, 92.57, 781.0]"
+negative_052.jpg,Bosendorfer,4,15.4286,15,bosendorfer_logo_01.jpg@0.2,"[948.11, 748.02, 1024.0, 879.84]"
+negative_060.jpg,Roland,1,16.3265,16,roland_logo_03.jpg@0.55,"[336.56, 331.0, 397.0, 389.0]"
+roland3_aug.jpg,Roland,1,17.4857,17,roland_logo_01.jpg@0.2,"[479.16, 349.08, 595.72, 388.35]"
+yamaha12_clean.jpg,Fazioli,5,17.5667,17,fazioli_logo_04.jpg@0.55,"[336.0, 231.96, 383.13, 262.27]"

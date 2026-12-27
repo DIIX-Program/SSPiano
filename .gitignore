@@ -1,0 +1,46 @@
+# Python & Virtual Environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+studio/frontend/.next/
+studio/frontend/out/
+*.tsbuildinfo
+
+# Temporary / Legacy Reference Folders
+ai-website-cloner-template/
+piano-logo-dataset-v4/
+runs/
+v/
+
+# Model Weights & Binary Checkpoints
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Runtime Studio State & Logs
+outputs/sspiano_studio/
+
+# Heavy Generated Audit / Preview / Rerun Caches (keep CSVs, reports, and key figures)
+outputs/experiments/task10_reproducibility/reruns/
+outputs/**/visual_review/
+outputs/**/cropped_templates/
+outputs/**/crop_previews/
+outputs/**/negative_contact_sheets/
+outputs/audit/inventory/
+outputs/audit/annotations/
+outputs/audit/provenance/
+outputs/audit/negative_samples/
+
+# Heavy Raw Dataset Images (keep labels, templates, and metadata CSV/YAML)
+piano-logo-dataset/piano-logo-dataset/images/
+piano-logo-dataset/piano-logo-dataset/previews/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

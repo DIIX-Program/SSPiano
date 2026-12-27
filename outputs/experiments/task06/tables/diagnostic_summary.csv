@@ -1,0 +1,4 @@
+experiment,roi_eval_pairs,mean_roi_kp,max_knn_matches,max_ratio_matches,mean_d1,mean_d2,mean_ratio,max_inliers,accepted_count
+A2_controlled,23397,82.3,903,62,111.9,115.09,0.9733,0,0
+B1_multiscale_tpl,70191,82.3,501,46,111.58,114.74,0.9733,0,0
+B2_train_real_crops,62392,82.3,1000,21,111.69,114.85,0.9734,0,0

@@ -1,0 +1,17 @@
+image_a,split_a,image_b,split_b,cross_split,exact_sha256_match,dhash_distance,phash_distance,ssim,orb_good_matches,orb_ransac_inliers,strong_visual_match
+bosendorfer06_aug.jpg,train,bosendorfer06_clean.jpg,train,False,False,16,6,0.4325,521,514,True
+bosendorfer18_aug.jpg,train,bosendorfer18_clean.jpg,train,False,False,9,10,0.4903,791,769,True
+bosendorfer18_aug.jpg,train,bosendorfer_ai_03_macro_walnut.jpg,test,True,False,14,8,0.3953,79,50,True
+bosendorfer18_aug.jpg,train,bosendorfer_ai_03_macro_walnut_aug2.jpg,test,True,False,12,8,0.4198,97,55,True
+bosendorfer18_aug2.jpg,train,bosendorfer18_clean.jpg,train,False,False,9,14,0.493,446,437,True
+bosendorfer18_clean.jpg,train,bosendorfer_ai_03_macro_walnut.jpg,test,True,False,7,6,0.3056,133,100,True
+bosendorfer19_aug.jpg,train,bosendorfer19_clean.jpg,train,False,False,9,10,0.5135,849,847,True
+casio8_clean.jpg,train,casio9_clean.jpg,val,True,False,9,18,0.4908,56,19,True
+casio_ai_03_macro_black_aug2.jpg,train,casio_ai_03_macro_black_aug4.jpg,train,False,False,7,14,0.2888,329,308,True
+fazioli17_aug.jpg,train,fazioli17_clean.jpg,train,False,False,10,14,0.484,493,483,True
+kawai28_clean.jpg,train,negative_012.jpg,train,False,False,10,30,0.6079,5,4,False
+kawai_ai_04_hands_cream.jpg,train,kawai_ai_03_macro_walnut.jpg,test,True,False,10,24,0.3421,5,0,False
+negative_036.jpg,train,kawai_ai_03_macro_walnut.jpg,test,True,False,10,26,0.2517,13,4,False
+yamaha18_aug.jpg,train,yamaha18_clean.jpg,train,False,False,7,20,0.4351,417,380,True
+bosendorfer20_aug.jpg,val,bosendorfer20_clean.jpg,val,False,False,7,34,0.428,377,359,True
+bosendorfer_ai_03_macro_walnut.jpg,test,bosendorfer_ai_03_macro_walnut_aug2.jpg,test,False,False,6,14,0.4493,622,613,True

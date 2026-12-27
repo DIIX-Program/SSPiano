@@ -1,0 +1,5 @@
+experiment,test_subset,best_epoch,best_val_macro_f1,count,accuracy,macro_precision,macro_recall,macro_f1
+real_only,all_test,6,0.8473,18,0.8889,0.9167,0.9167,0.8968
+full_data,all_test,20,0.9518,38,0.9737,0.9762,0.9583,0.9634
+full_data,real_only,20,0.9518,18,0.9444,0.9583,0.9444,0.9429
+full_data,aug_ai_supplementary,20,0.9518,20,1.0,1.0,1.0,1.0

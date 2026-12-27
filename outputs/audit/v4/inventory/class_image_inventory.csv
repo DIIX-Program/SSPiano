@@ -1,0 +1,7 @@
+class_id,brand,total_boxes,unique_images,train_images,val_images,test_images,real_photo_cleaned,real_photo_web,augmented_from_real,ai_generated,augmented_from_ai
+0,Yamaha,47,47,31,10,6,20,0,19,4,4
+1,Roland,49,49,35,10,4,25,0,16,8,0
+2,Kawai,49,49,33,9,7,28,0,17,4,0
+3,Casio,61,59,39,14,6,7,14,21,4,13
+4,Bosendorfer,56,50,31,10,9,20,0,21,4,5
+5,Fazioli,57,54,35,13,6,16,4,23,4,7

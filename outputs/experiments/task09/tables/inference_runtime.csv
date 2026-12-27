@@ -1,0 +1,2 @@
+method,stage,count,mean_ms,median_ms,std_ms,min_ms,max_ms
+OWLv2,inference,46,437.618,437.853,3.815,430.51,447.678

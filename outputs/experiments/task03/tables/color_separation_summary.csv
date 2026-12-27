@@ -1,0 +1,7 @@
+data_group,hist_mode,intra_pairs,intra_mean,intra_std,inter_pairs,inter_mean,inter_std,inter_minus_intra,cohens_d
+real_train_crops,HS,674,0.7557,0.1502,3512,0.7646,0.1412,0.0089,0.0608
+real_train_crops,SV,674,0.7925,0.1378,3512,0.8008,0.1297,0.0083,0.0624
+unique_templates,HS,374,0.6528,0.2447,2041,0.6348,0.2603,-0.018,-0.0712
+unique_templates,SV,374,0.7805,0.2226,2041,0.7506,0.2559,-0.0299,-0.1248
+augmented_ai_train_crops,HS,1086,0.6803,0.1662,5469,0.7446,0.1321,0.0643,0.4281
+augmented_ai_train_crops,SV,1086,0.759,0.1656,5469,0.8123,0.1248,0.0533,0.3635

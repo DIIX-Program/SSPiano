@@ -1,0 +1,5 @@
+split,image_files,label_files,empty_label_files,non_empty_label_files,total_boxes,positive_images,negative_images,missing_labels,orphan_labels,unreadable_images,unsupported_extensions
+train,246,246,42,204,207,204,42,0,0,0,0
+val,75,75,9,66,74,66,9,0,0,0,0
+test,47,47,9,38,38,38,9,0,0,0,0
+total,368,368,60,308,319,308,60,0,0,0,0

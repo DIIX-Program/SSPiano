@@ -1,0 +1,7 @@
+class_id,brand,support,precision,recall,f1,experiment,subset
+0,Yamaha,3,0.75,1.0,0.8571,real_only,all_test
+1,Roland,3,0.75,1.0,0.8571,real_only,all_test
+2,Kawai,4,1.0,0.5,0.6667,real_only,all_test
+3,Casio,3,1.0,1.0,1.0,real_only,all_test
+4,Bosendorfer,2,1.0,1.0,1.0,real_only,all_test
+5,Fazioli,3,1.0,1.0,1.0,real_only,all_test

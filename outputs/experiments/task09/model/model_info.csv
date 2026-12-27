@@ -1,0 +1,2 @@
+model_id,device,gpu_name,init_ms,peak_vram_mb,frozen_prompt_set,frozen_threshold
+google/owlv2-base-patch16-ensemble,cuda:0,NVIDIA GeForce RTX 3050 6GB Laptop GPU,3541.82,780.41,simple_logo,0.3

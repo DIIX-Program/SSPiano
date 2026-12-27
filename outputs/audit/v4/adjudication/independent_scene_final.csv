@@ -1,0 +1,7 @@
+class_id,brand,real_photo_cleaned,real_photo_web,adjudicated_independent_real_scenes,target_minimum,deficit,meets_target,notes
+0,Yamaha,20,0,20,20,0,True,Verified independent real photos.
+1,Roland,25,0,25,20,0,True,Verified independent real photos.
+2,Kawai,28,0,28,20,0,True,Verified independent real photos.
+3,Casio,7,14,21,20,0,True,casio8_clean & casio9_clean adjudicated as distinct rooms (LEAK_004 rejected); 14 Wikimedia photos verified.
+4,Bosendorfer,20,0,20,20,0,True,Verified independent real photos.
+5,Fazioli,16,4,20,20,0,True,4 Wikimedia photos verified.

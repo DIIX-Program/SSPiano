@@ -1,0 +1,10 @@
+threshold,nms_type,nms_iou,num_detections,total_tp,total_fp,total_fn,micro_precision,micro_recall,micro_f1,macro_precision,macro_recall,macro_f1
+0.2,region_arbitration,0.3,152,27,125,47,0.1776,0.3649,0.2389,0.095,0.3424,0.1452
+0.25,region_arbitration,0.3,116,27,89,47,0.2328,0.3649,0.2842,0.1183,0.3424,0.1728
+0.3,region_arbitration,0.3,96,27,69,47,0.2812,0.3649,0.3176,0.1415,0.3424,0.1984
+0.35,region_arbitration,0.3,82,27,55,47,0.3293,0.3649,0.3462,0.1647,0.3424,0.2214
+0.4,region_arbitration,0.3,74,27,47,47,0.3649,0.3649,0.3649,0.1815,0.3424,0.2355
+0.45,region_arbitration,0.3,62,26,36,48,0.4194,0.3514,0.3824,0.2098,0.3319,0.2556
+0.5,region_arbitration,0.3,44,21,23,53,0.4773,0.2838,0.3559,0.2381,0.2604,0.2481
+0.55,region_arbitration,0.3,20,13,7,61,0.65,0.1757,0.2766,0.3283,0.1507,0.2012
+0.6,region_arbitration,0.3,7,6,1,68,0.8571,0.0811,0.1481,0.3,0.0639,0.1027

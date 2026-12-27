@@ -1,0 +1,6 @@
+case_id,filename,brand,gt_box_px,gt_size_px,a1_full_kp,a1_knn_max,a1_ratio_max,a1_inliers_max,a2_roi_kp_mean,a2_knn_max,a2_ratio_max,a2_inliers_max,failure_stage,explanation
+FAIL_01,bosendorfer15_clean.jpg,Bosendorfer,"(271,643,722,745)",451x102,1500,903,0,0,0.5,903,0,0,Ratio Test / RANSAC Homography,BP missed logo (piano body >60% merged/filtered); scale mismatch 839px tpl vs scene
+FAIL_02,casio11_clean.jpg,Casio,"(236,268,302,285)",67x16,1500,302,0,0,69.3,302,0,0,Ratio Test / RANSAC Homography,Tiny distant logo (66x16 px) + keyboard clutter; insufficient distinctive ORB corners
+FAIL_03,roland20_clean.jpg,Roland,"(486,377,543,391)",56x14,1500,436,0,0,50.3,436,0,0,Ratio Test / RANSAC Homography,Tiny distant logo (56x14 px) + severe scale mismatch vs 839px template
+FAIL_04,yamaha4_clean.jpg,Yamaha,"(481,408,666,545)",184x137,1500,644,0,0,0.0,0,0,0,Ratio Test / RANSAC Homography,Metallic gold logo on dark lacquer with reflective/keyboard clutter
+FAIL_05,kawai1_clean.jpg,Kawai,"(420,336,507,356)",87x20,1500,386,0,0,83.3,386,0,0,Ratio Test / RANSAC Homography,Small low-contrast logo (87x20 px); Ratio Test matches fail RANSAC (0 inliers)

@@ -1,0 +1,7 @@
+brand,tp,fp,fn,precision,recall,f1
+Yamaha,0,0,6,0.0,0.0,0.0
+Roland,0,0,4,0.0,0.0,0.0
+Kawai,0,0,7,0.0,0.0,0.0
+Casio,1,0,5,1.0,0.1667,0.2857
+Bosendorfer,7,1,2,0.875,0.7778,0.8235
+Fazioli,0,0,6,0.0,0.0,0.0

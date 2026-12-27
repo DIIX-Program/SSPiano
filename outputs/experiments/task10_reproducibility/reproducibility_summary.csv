@@ -1,0 +1,8 @@
+task,status,details
+Task 03,EXACT_REPRODUCED,rows=6
+Task 06,EXACT_REPRODUCED,metrics identical; runtime varies by run
+Task 07,EXACT_REPRODUCED,rows=2
+Task 04,VERIFIED_ARTIFACTS,Verified via existing artifacts & unit tests
+Task 05,VERIFIED_ARTIFACTS,Verified via existing artifacts & unit tests
+Task 08,VERIFIED_ARTIFACTS,Verified via existing artifacts & unit tests
+Task 09,VERIFIED_ARTIFACTS,"Verified via existing artifacts, unit tests & OWLv2 load smoke test"

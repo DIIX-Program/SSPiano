@@ -1,0 +1,13 @@
+mode,brand,test_box_count,mean_coverage_pct,mean_area_ratio_pct
+HS,Yamaha,6,45.01,31.53
+HS,Roland,4,78.31,36.34
+HS,Kawai,7,60.33,36.18
+HS,Casio,6,96.16,38.69
+HS,Bosendorfer,9,31.35,25.34
+HS,Fazioli,6,70.17,36.24
+SV,Yamaha,6,0.0,2.82
+SV,Roland,4,83.09,38.6
+SV,Kawai,7,82.98,46.91
+SV,Casio,6,98.64,37.8
+SV,Bosendorfer,9,47.64,39.55
+SV,Fazioli,6,66.48,38.0

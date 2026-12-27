@@ -1,0 +1,7 @@
+source_type,image_count,train_count,val_count,test_count,percentage,box_count
+ai_generated,28,19,6,3,7.61,28
+augmented_from_ai,29,19,7,3,7.88,29
+augmented_from_real,117,77,26,14,31.79,120
+real_photo,60,42,9,9,16.3,0
+real_photo_cleaned,116,77,24,15,31.52,121
+real_photo_web,18,12,3,3,4.89,21

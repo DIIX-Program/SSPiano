@@ -1,0 +1,62 @@
+experiment:
+  random_seed: 42
+  output_dir: outputs/experiments/task03
+histogram:
+  hs_bins:
+  - 30
+  - 32
+  sv_bins:
+  - 32
+  - 32
+  h_range:
+  - 0
+  - 180
+  s_range:
+  - 0
+  - 256
+  v_range:
+  - 0
+  - 256
+  normalization: prob
+  color_space: HSV
+backprojection:
+  output_dir: outputs/experiments/task04
+  ratio_epsilon: 1.0e-08
+  border_bg_color_dist: 25.0
+  blur_kernel: 9
+  threshold: 0.15
+  morph_kernel: 5
+  morph_iterations: 1
+  min_candidate_area_px: 100
+  max_candidate_area_ratio: 0.6
+  min_aspect_ratio: 0.25
+  max_aspect_ratio: 15.0
+  tuning_grid:
+    blur_kernels:
+    - 5
+    - 9
+    thresholds:
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.3
+exclusions:
+  pending_negatives:
+  - negative_020.jpg
+  - negative_058.jpg
+  - negative_006.jpg
+orb:
+  nfeatures: 1500
+  edge_threshold: 15
+  patch_size: 31
+  ref_nfeatures: 1000
+  ref_edge_threshold: 7
+  ref_patch_size: 15
+  ratio_threshold: 0.75
+  min_matches: 6
+  min_inliers: 5
+  min_inlier_ratio: 0.2
+ransac:
+  reprojection_threshold: 5.0
+  max_iterations: 2000

@@ -1,0 +1,5 @@
+method,tp,fp,fn,micro_precision,micro_recall,micro_f1,macro_f1,mean_ms
+"ORB Full Image (Repaired, min_inliers=12)",8,1,30,0.8889,0.2105,0.3404,0.1849,1247.6
+"Backprojection + ORB (Repaired, min_inliers=15)",2,4,36,0.3333,0.0526,0.0909,0.1032,2484.5
+OWLv2 Optimized (Task 11),14,13,24,0.5185,0.3684,0.4308,0.2753,441.63
+Supervised YOLOv8n (Task 12),23,7,15,0.7667,0.6053,0.6765,0.6621,19.404

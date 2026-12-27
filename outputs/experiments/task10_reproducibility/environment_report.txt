@@ -1,0 +1,39 @@
+﻿--- A. Python & Virtual Environment Validation ---
+Python Version : 3.12.10
+Platform       : Windows-11-10.0.26300-SP0
+sys.executable : D:\HocTap\HocThacSy\Môn Hệ thống thị giác máy tính_TS. Võ Thị Tường Vi\SSPiano\.venv\Scripts\python.exe
+sys.prefix     : D:\HocTap\HocThacSy\Môn Hệ thống thị giác máy tính_TS. Võ Thị Tường Vi\SSPiano\.venv
+In virtualenv  : True
+[PASS] Python 3.12.x and .venv verified.
+
+--- Package Import & Location Validation ---
+[PASS] numpy           2.5.5          (from .venv: True)
+[PASS] opencv-python   5.1.0          (from .venv: True)
+[PASS] pandas          3.1.2          (from .venv: True)
+[PASS] matplotlib      3.11.2         (from .venv: True)
+[PASS] scikit-learn    1.10.0         (from .venv: True)
+[PASS] Pillow          13.0.0         (from .venv: True)
+[PASS] PyYAML          6.0.5          (from .venv: True)
+[PASS] tqdm            4.70.2         (from .venv: True)
+[PASS] pytest          9.2.0          (from .venv: True)
+[PASS] torch           2.11.0+cu128   (from .venv: True)
+[PASS] torchvision     0.26.0+cu128   (from .venv: True)
+
+--- B. OpenCV API & Synthetic ORB Smoke Test ---
+[PASS] cv2.ORB_create callable: True
+[PASS] cv2.BFMatcher callable: True
+[PASS] cv2.findHomography callable: True
+[PASS] cv2.calcBackProject callable: True
+[PASS] cv2.compareHist callable: True
+[PASS] Synthetic ORB test: keypoints=175, descriptors.shape=(175, 32)
+
+--- C. CUDA Computation Smoke Test ---
+PyTorch CUDA available : True
+PyTorch CUDA build     : 12.8
+GPU Name               : NVIDIA GeForce RTX 3050 6GB Laptop GPU
+VRAM (Free / Total)    : 4.97 GiB / 6.00 GiB
+Output tensor device   : cuda:0 (is_cuda=True)
+Output tensor finite   : True
+[PASS] CUDA matrix multiplication smoke test passed.
+
+Environment verification PASSED.

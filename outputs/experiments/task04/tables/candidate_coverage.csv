@@ -1,0 +1,7 @@
+mode,reference_source,subset,count,mean_coverage_pct,median_coverage_pct
+HS,train_real_crops,real_only,18,71.95,79.78
+HS,train_real_crops,aug_ai_supplementary,20,49.53,47.93
+HS,train_real_crops,all_positive,38,60.15,68.4
+SV,train_real_crops,real_only,18,70.08,80.87
+SV,train_real_crops,aug_ai_supplementary,20,53.56,55.77
+SV,train_real_crops,all_positive,38,61.39,66.67

@@ -1,0 +1,66 @@
+{
+  "_description": "Verified manual visual inspection findings for all 60 negative samples (Task 02.4).",
+  "default_status": "VALID_NEGATIVE",
+  "overrides": {
+    "negative_020.jpg": {
+      "review_status": "INVALID_NEGATIVE",
+      "other_visible_logos": "Bosendorfer (target brand)",
+      "visual_notes": "Visible gold Bosendorfer logo on the left cheek/side of the grand piano."
+    },
+    "negative_058.jpg": {
+      "review_status": "INVALID_NEGATIVE",
+      "other_visible_logos": "Yamaha (target brand)",
+      "visual_notes": "Visible gold YAMAHA logo on the fallboard of the grand piano."
+    },
+    "negative_006.jpg": {
+      "review_status": "AMBIGUOUS",
+      "other_visible_logos": "Illegible blurred badge on left synthesizer panel",
+      "visual_notes": "Small blurred text on left edge of white synthesizer under plastic wrap; cannot confirm or rule out target brand."
+    },
+    "negative_018.jpg": {
+      "review_status": "VALID_NEGATIVE",
+      "other_visible_logos": "EMS Synthi 200",
+      "visual_notes": "Non-target synthesizer brand (EMS Synthi 200)."
+    },
+    "negative_024.jpg": {
+      "review_status": "VALID_NEGATIVE",
+      "other_visible_logos": "Moog;Strymon",
+      "visual_notes": "Non-target synthesizer/pedal brands (Moog, Strymon)."
+    },
+    "negative_044.jpg": {
+      "review_status": "VALID_NEGATIVE",
+      "other_visible_logos": "Antique fortepiano maker plaque (non-target)",
+      "visual_notes": "Historical fortepiano museum room; small maker plaque is non-target."
+    },
+    "negative_008.jpg": {
+      "review_status": "VALID_NEGATIVE",
+      "other_visible_logos": "",
+      "visual_notes": "No target logo. Note: near-duplicate bedroom scene with negative_043.jpg (val)."
+    },
+    "negative_043.jpg": {
+      "review_status": "VALID_NEGATIVE",
+      "other_visible_logos": "",
+      "visual_notes": "No target logo. Note: near-duplicate bedroom scene with negative_008.jpg (train)."
+    },
+    "negative_038.jpg": {
+      "review_status": "VALID_NEGATIVE",
+      "other_visible_logos": "",
+      "visual_notes": "No target logo. Note: same log cabin interior as negative_060.jpg (test)."
+    },
+    "negative_060.jpg": {
+      "review_status": "VALID_NEGATIVE",
+      "other_visible_logos": "",
+      "visual_notes": "No target logo. Note: same log cabin interior as negative_038.jpg (train)."
+    },
+    "negative_047.jpg": {
+      "review_status": "VALID_NEGATIVE",
+      "other_visible_logos": "",
+      "visual_notes": "No target logo. Note: same hands/smartwatch session as negative_053.jpg (test)."
+    },
+    "negative_053.jpg": {
+      "review_status": "VALID_NEGATIVE",
+      "other_visible_logos": "",
+      "visual_notes": "No target logo. Note: same hands/smartwatch session as negative_047.jpg (val)."
+    }
+  }
+}

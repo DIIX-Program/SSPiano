@@ -1,0 +1,61 @@
+filename,split,scene,image_width,image_height,readable,label_file_exists,label_file_empty,review_status,other_visible_logos,visual_notes,license
+negative_001.jpg,train,choir singing church,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 4.0
+negative_002.jpg,train,hands playing piano keys,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,No restrictions
+negative_003.jpg,train,street cafe exterior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_004.jpg,train,piano strings interior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_005.jpg,train,piano strings interior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,Public domain
+negative_006.jpg,train,synthesizer keyboard close up,1024,1024,True,True,True,AMBIGUOUS,Illegible blurred badge on left synthesizer panel,Small blurred text on left edge of white synthesizer under plastic wrap; cannot confirm or rule out target brand.,CC BY-SA 4.0
+negative_007.jpg,train,street cafe exterior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_008.jpg,train,bedroom interior window,1024,1024,True,True,True,VALID_NEGATIVE,,No target logo. Note: near-duplicate bedroom scene with negative_043.jpg (val).,CC BY-SA 4.0
+negative_009.jpg,train,cello orchestra,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC0
+negative_010.jpg,train,synthesizer keyboard close up,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_011.jpg,train,hands playing piano keys,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_012.jpg,train,choir singing church,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 2.0
+negative_013.jpg,train,sheet music piano stand,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC0
+negative_014.jpg,train,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,No restrictions
+negative_015.jpg,train,sheet music piano stand,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_016.jpg,train,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC0
+negative_017.jpg,train,grand piano back view,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 3.0
+negative_018.jpg,train,synthesizer keyboard close up,1024,1024,True,True,True,VALID_NEGATIVE,EMS Synthi 200,Non-target synthesizer brand (EMS Synthi 200).,CC0
+negative_019.jpg,train,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_020.jpg,train,grand piano back view,1024,1024,True,True,True,INVALID_NEGATIVE,Bosendorfer (target brand),Visible gold Bosendorfer logo on the left cheek/side of the grand piano.,CC BY 2.0
+negative_021.jpg,train,sheet music piano stand,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC0
+negative_022.jpg,train,hands playing piano keys,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC0
+negative_023.jpg,train,bedroom interior window,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC0
+negative_024.jpg,train,synthesizer keyboard close up,1024,1024,True,True,True,VALID_NEGATIVE,Moog;Strymon,"Non-target synthesizer/pedal brands (Moog, Strymon).",CC0
+negative_025.jpg,train,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 3.0
+negative_026.jpg,train,hands playing piano keys,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,No restrictions
+negative_027.jpg,train,grand piano back view,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_028.jpg,train,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_029.jpg,train,sheet music piano stand,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,Public domain
+negative_030.jpg,train,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_031.jpg,train,piano strings interior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 3.0
+negative_032.jpg,train,sheet music piano stand,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 3.0
+negative_033.jpg,train,choir singing church,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC0
+negative_034.jpg,train,sheet music piano stand,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,Public domain
+negative_035.jpg,train,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_036.jpg,train,piano strings interior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_037.jpg,train,choir singing church,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_038.jpg,train,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,No target logo. Note: same log cabin interior as negative_060.jpg (test).,CC BY 2.0
+negative_039.jpg,train,sheet music piano stand,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_040.jpg,train,street cafe exterior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_041.jpg,train,piano strings interior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_042.jpg,train,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_043.jpg,val,bedroom interior window,1024,1024,True,True,True,VALID_NEGATIVE,,No target logo. Note: near-duplicate bedroom scene with negative_008.jpg (train).,CC BY-SA 4.0
+negative_044.jpg,val,grand piano back view,1024,1024,True,True,True,VALID_NEGATIVE,Antique fortepiano maker plaque (non-target),Historical fortepiano museum room; small maker plaque is non-target.,CC BY-SA 3.0
+negative_045.jpg,val,sheet music piano stand,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 2.0
+negative_046.jpg,val,choir singing church,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,Public domain
+negative_047.jpg,val,hands playing piano keys,1024,1024,True,True,True,VALID_NEGATIVE,,No target logo. Note: same hands/smartwatch session as negative_053.jpg (test).,CC BY 4.0
+negative_048.jpg,val,cello orchestra,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_049.jpg,val,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_050.jpg,val,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_051.jpg,val,hands playing piano keys,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC0
+negative_052.jpg,test,bedroom interior window,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_053.jpg,test,hands playing piano keys,1024,1024,True,True,True,VALID_NEGATIVE,,No target logo. Note: same hands/smartwatch session as negative_047.jpg (val).,CC BY 4.0
+negative_054.jpg,test,piano strings interior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_055.jpg,test,piano strings interior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_056.jpg,test,piano strings interior,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_057.jpg,test,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY-SA 4.0
+negative_058.jpg,test,grand piano back view,1024,1024,True,True,True,INVALID_NEGATIVE,Yamaha (target brand),Visible gold YAMAHA logo on the fallboard of the grand piano.,CC BY 2.0
+negative_059.jpg,test,hands playing piano keys,1024,1024,True,True,True,VALID_NEGATIVE,,Visually inspected: no target logo detected.,CC BY 2.0
+negative_060.jpg,test,living room interior sofa,1024,1024,True,True,True,VALID_NEGATIVE,,No target logo. Note: same log cabin interior as negative_038.jpg (train).,CC BY 2.0

@@ -1,0 +1,7 @@
+mode,reference_source,subset,count,mean_area_ratio_pct,median_area_ratio_pct
+HS,train_real_crops,real_only,18,36.63,38.31
+HS,train_real_crops,aug_ai_supplementary,20,30.31,34.3
+HS,train_real_crops,all_positive,38,33.3,35.71
+SV,train_real_crops,real_only,18,35.59,41.74
+SV,train_real_crops,aug_ai_supplementary,20,33.5,36.88
+SV,train_real_crops,all_positive,38,34.49,37.31

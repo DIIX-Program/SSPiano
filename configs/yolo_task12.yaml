@@ -1,0 +1,24 @@
+framework: ultralytics==8.4.259
+pretrained_weights: yolov8n.pt
+selected_variant: yolo_a_640_full
+checkpoint_path: "D:\\HocTap\\HocThacSy\\M\xF4n H\u1EC7 th\u1ED1ng th\u1ECB gi\xE1\
+  c m\xE1y t\xEDnh_TS. V\xF5 Th\u1ECB T\u01B0\u1EDDng Vi\\SSPiano\\outputs\\experiments\\\
+  task12_yolo\\checkpoints\\yolo_a_640_full_best.pt"
+checkpoint_sha256: 25a382167b2fbe9c5df4f079a00446dc61d3b36c347d2dba13d6e84f046917bd
+dataset_manifest_sha256: 3c1466d489f25ec64e380b5383e61cd41ddba4689b10da142fdf761c6918c2aa
+imgsz: 640
+conf_threshold: 0.25
+iou_nms: 0.45
+seed: 42
+classes:
+  0: Yamaha
+  1: Roland
+  2: Kawai
+  3: Casio
+  4: Bosendorfer
+  5: Fazioli
+validation_metrics:
+  macro_f1: 0.7789
+  micro_f1: 0.7704
+  val_map50: 0.799
+  val_map50_95: 0.4921

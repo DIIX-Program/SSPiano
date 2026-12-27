@@ -1,0 +1,15 @@
+metric,value
+total_negative_images,60
+valid_negative,57
+invalid_negative,2
+ambiguous,1
+unreadable,0
+pending_visual_inspection,0
+valid_negative_train,40
+valid_negative_val,9
+valid_negative_test,8
+complete_source_url_count,60
+complete_license_count,60
+complete_artist_count,60
+positive_negative_similarity_candidates,2
+meets_30_valid_negatives_requirement,True

@@ -1,0 +1,6 @@
+method,input,micro_precision,micro_recall,micro_f1,macro_f1,mAP50,mean_ms
+ORB Full Image (Task 05),Full scene,0.0,0.0,0.0,0.0,N/A,43.41
+"Backprojection + ORB (Task 06, PROVISIONAL)",Full scene / ROI,0.0,0.0,0.0,0.0,N/A,494.61
+OWLv2 Zero-Shot (Task 09),Full scene,0.3019,0.4211,0.3516,0.2105,N/A,437.62
+OWLv2 Optimized (Task 11),Full scene,0.5185,0.3684,0.4308,0.2753,N/A,441.63
+Supervised YOLO (yolo_a_640_full),Full scene,0.7667,0.6053,0.6765,0.6621,0.6266,19.404

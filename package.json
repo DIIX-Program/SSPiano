@@ -1,0 +1,12 @@
+{
+  "name": "sspiano-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/run_studio.mjs",
+    "start": "node scripts/run_studio.mjs --prod",
+    "build": "npm --prefix studio/frontend run build",
+    "check": "npm --prefix studio/frontend run check",
+    "stop": "powershell -ExecutionPolicy Bypass -File ./stop-studio.ps1"
+  }
+}

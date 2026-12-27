@@ -1,0 +1,5 @@
+method,subset,mean_ms,total_tp,total_fp,total_fn,micro_precision,micro_recall,micro_f1,macro_precision,macro_recall,macro_f1
+B1_bp_orb_multiscale_tpl_PROVISIONAL,all_test,514.33,0,0,38,0.0,0.0,0.0,0.0,0.0,0.0
+B1_bp_orb_multiscale_tpl_PROVISIONAL,real_only,514.33,0,0,18,0.0,0.0,0.0,0.0,0.0,0.0
+B2_bp_orb_train_real_crops_PROVISIONAL,all_test,698.07,0,0,38,0.0,0.0,0.0,0.0,0.0,0.0
+B2_bp_orb_train_real_crops_PROVISIONAL,real_only,698.07,0,0,18,0.0,0.0,0.0,0.0,0.0,0.0

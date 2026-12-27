@@ -1,0 +1,33 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\HocTap\HocThacSy\Môn Hệ thống thị giác máy tính_TS. Võ Thị Tường Vi\SSPiano\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\HocTap\HocThacSy\Môn Hệ thống thị giác máy tính_TS. Võ Thị Tường Vi\SSPiano
+plugins: anyio-4.16.0, huggingface_hub-2.8.0
+collecting ... collected 24 items
+
+tests/test_annotation_audit.py::test_parse_yolo_line_valid PASSED        [  4%]
+tests/test_annotation_audit.py::test_parse_yolo_line_invalid_class_id PASSED [  8%]
+tests/test_annotation_audit.py::test_parse_yolo_line_invalid_coordinates PASSED [ 12%]
+tests/test_annotation_audit.py::test_geometry_out_of_range_and_zero_area PASSED [ 16%]
+tests/test_annotation_audit.py::test_yolo_to_pixel_and_iou PASSED        [ 20%]
+tests/test_annotation_audit.py::test_dataset_annotations_integration PASSED [ 25%]
+tests/test_backprojection.py::test_histogram_ratio_identical_and_zeros PASSED [ 29%]
+tests/test_backprojection.py::test_backprojection_locates_colored_patch PASSED [ 33%]
+tests/test_backprojection_orb.py::test_expand_and_clip_and_local_to_global PASSED [ 37%]
+tests/test_backprojection_orb.py::test_orb_inside_roi_maps_to_global_coordinates PASSED [ 41%]
+tests/test_color_analysis.py::test_bhattacharyya_matches_opencv PASSED   [ 45%]
+tests/test_color_analysis.py::test_hs_and_sv_histogram_extraction PASSED [ 50%]
+tests/test_dataset_inventory.py::test_inventory_audit_counts_and_consistency PASSED [ 54%]
+tests/test_evaluation_summary.py::test_runtime_summary_statistics PASSED [ 58%]
+tests/test_evaluation_summary.py::test_zero_prediction_evaluation_reports_zero_tp_fp PASSED [ 62%]
+tests/test_negative_audit.py::test_negative_audit_counts_and_labels PASSED [ 66%]
+tests/test_orb_detection.py::test_orb_pipeline_on_synthetic_textured_logo PASSED [ 70%]
+tests/test_orb_detection.py::test_nms_and_one_to_one_evaluation PASSED   [ 75%]
+tests/test_owlv2_detector.py::test_owlv2_filter_and_nms PASSED           [ 79%]
+tests/test_provenance_audit.py::test_hashes_and_ssim_identical PASSED    [ 83%]
+tests/test_provenance_audit.py::test_connected_components_grouping PASSED [ 87%]
+tests/test_resnet18_classifier.py::test_letterbox_and_no_horizontal_flip PASSED [ 91%]
+tests/test_resnet18_classifier.py::test_resnet18_output_shape_and_metrics PASSED [ 95%]
+tests/test_template_audit.py::test_template_audit_v4 PASSED              [100%]
+
+============================= 24 passed in 24.55s =============================

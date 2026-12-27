@@ -1,0 +1,6 @@
+variant,macro_f1,micro_f1,macro_precision,macro_recall
+"Task09_Baseline_Val (A, t=0.30, global_0.45)",0.1925,0.3068,0.1359,0.3424
+"Best_NMS_Only (region_arbitration, iou=0.3)",0.1984,0.3176,0.1415,0.3424
+Best_Threshold_Only (t=0.45),0.2556,0.3824,0.2098,0.3319
+"Best_Prompt_Only (Prompt_Set_A_Baseline, t=0.30)",0.1984,0.3176,0.1415,0.3424
+"Best_Combined (Prompt_Set_A_Baseline, t=0.45, region_arbitration_0.3)",0.2556,0.3824,0.2098,0.3319

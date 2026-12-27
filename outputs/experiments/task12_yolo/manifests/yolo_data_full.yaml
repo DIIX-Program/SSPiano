@@ -1,0 +1,18 @@
+path: "D:\\HocTap\\HocThacSy\\M\xF4n H\u1EC7 th\u1ED1ng th\u1ECB gi\xE1c m\xE1y t\xED\
+  nh_TS. V\xF5 Th\u1ECB T\u01B0\u1EDDng Vi\\SSPiano\\piano-logo-dataset\\piano-logo-dataset"
+train: "D:\\HocTap\\HocThacSy\\M\xF4n H\u1EC7 th\u1ED1ng th\u1ECB gi\xE1c m\xE1y t\xED\
+  nh_TS. V\xF5 Th\u1ECB T\u01B0\u1EDDng Vi\\SSPiano\\outputs\\experiments\\task12_yolo\\\
+  manifests\\train_full.txt"
+val: "D:\\HocTap\\HocThacSy\\M\xF4n H\u1EC7 th\u1ED1ng th\u1ECB gi\xE1c m\xE1y t\xED\
+  nh_TS. V\xF5 Th\u1ECB T\u01B0\u1EDDng Vi\\SSPiano\\outputs\\experiments\\task12_yolo\\\
+  manifests\\val.txt"
+test: "D:\\HocTap\\HocThacSy\\M\xF4n H\u1EC7 th\u1ED1ng th\u1ECB gi\xE1c m\xE1y t\xED\
+  nh_TS. V\xF5 Th\u1ECB T\u01B0\u1EDDng Vi\\SSPiano\\outputs\\experiments\\task12_yolo\\\
+  manifests\\test.txt"
+names:
+  0: Yamaha
+  1: Roland
+  2: Kawai
+  3: Casio
+  4: Bosendorfer
+  5: Fazioli

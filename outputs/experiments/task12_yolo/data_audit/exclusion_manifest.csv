@@ -1,0 +1,4 @@
+filename,split,reason
+negative_020.jpg,train,Contains visible Bosendorfer logo with empty label (Task 02.5).
+negative_006.jpg,train,Ambiguous blurred text under plastic wrap (Task 02.5).
+negative_058.jpg,test,Contains visible Yamaha logo with empty label (Task 02.5).

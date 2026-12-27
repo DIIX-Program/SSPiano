@@ -1,0 +1,7 @@
+leakage_id,leakage_category,image_a,split_a,source_type_a,image_b,split_b,source_type_b,evidence,relationship_status
+LEAK_001,near_duplicate_cross_split,bosendorfer18_aug.jpg,train,augmented_from_real,bosendorfer_ai_03_macro_walnut.jpg,test,ai_generated,"dHash=14, pHash=8, SSIM=0.3953, ORB_inliers=50",PROBABLE
+LEAK_002,near_duplicate_cross_split,bosendorfer18_aug.jpg,train,augmented_from_real,bosendorfer_ai_03_macro_walnut_aug2.jpg,test,augmented_from_ai,"dHash=12, pHash=8, SSIM=0.4198, ORB_inliers=55",PROBABLE
+LEAK_003,near_duplicate_cross_split,bosendorfer18_clean.jpg,train,real_photo_cleaned,bosendorfer_ai_03_macro_walnut.jpg,test,ai_generated,"dHash=7, pHash=6, SSIM=0.3056, ORB_inliers=100",PROBABLE
+LEAK_004,near_duplicate_cross_split,casio8_clean.jpg,train,real_photo_cleaned,casio9_clean.jpg,val,real_photo_cleaned,"dHash=9, pHash=18, SSIM=0.4908, ORB_inliers=19",PROBABLE
+LEAK_005,near_duplicate_cross_split,kawai_ai_04_hands_cream.jpg,train,ai_generated,kawai_ai_03_macro_walnut.jpg,test,ai_generated,"dHash=10, pHash=24, SSIM=0.3421, ORB_inliers=0",UNCERTAIN
+LEAK_006,negative_near_duplicate_cross_split,negative_036.jpg,train,real_photo,kawai_ai_03_macro_walnut.jpg,test,ai_generated,"dHash=10, pHash=26, SSIM=0.2517, ORB_inliers=4",UNCERTAIN

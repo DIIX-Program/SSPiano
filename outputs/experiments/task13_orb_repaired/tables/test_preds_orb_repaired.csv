@@ -1,0 +1,10 @@
+filename,brand,class_id,score,inliers,template,bbox_xyxy
+bosendorfer15_aug.jpg,Bosendorfer,4,67.5076,67,bosendorfer_logo_03.jpg@0.55,"[231.02, 601.32, 750.92, 722.05]"
+bosendorfer15_clean.jpg,Bosendorfer,4,67.4963,67,bosendorfer_logo_03.jpg@0.55,"[259.83, 635.22, 735.76, 748.04]"
+bosendorfer21_aug.jpg,Bosendorfer,4,12.1967,12,bosendorfer_logo_04.jpg@0.55,"[132.46, 358.52, 838.9, 725.66]"
+bosendorfer21_clean.jpg,Bosendorfer,4,12.1846,12,bosendorfer_logo_03.jpg@0.55,"[285.33, 384.91, 721.76, 590.58]"
+bosendorfer_ai_01_grand_stage.jpg,Bosendorfer,4,13.4333,13,bosendorfer_logo_04.jpg@0.2,"[293.88, 529.1, 461.48, 633.13]"
+bosendorfer_ai_01_grand_stage_aug.jpg,Bosendorfer,4,33.3793,33,bosendorfer_logo_03.jpg@0.35,"[482.83, 511.45, 738.41, 642.23]"
+bosendorfer_ai_03_macro_walnut.jpg,Bosendorfer,4,17.2361,17,bosendorfer_logo_04.jpg@0.55,"[172.12, 315.15, 896.22, 476.31]"
+bosendorfer_ai_03_macro_walnut_aug2.jpg,Bosendorfer,4,18.2338,18,bosendorfer_logo_03.jpg@0.55,"[160.96, 402.69, 886.74, 538.61]"
+casio11_aug3.jpg,Casio,3,19.3519,19,casio_logo_04.jpg@0.35,"[580.99, 344.09, 752.35, 389.64]"

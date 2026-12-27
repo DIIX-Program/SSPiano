@@ -1,0 +1,6 @@
+category,count,confirmed,probable_or_uncertain
+exact_duplicate_cross_split,0,0,0
+augmentation_lineage_cross_split,0,0,0
+source_group_cross_split,0,0,0
+near_duplicate_cross_split,5,0,5
+negative_near_duplicate_cross_split,1,0,1

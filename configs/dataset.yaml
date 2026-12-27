@@ -1,0 +1,55 @@
+dataset_version: "v4"
+
+dataset:
+  root: "piano-logo-dataset/piano-logo-dataset"
+  train_images: "images/train"
+  val_images: "images/val"
+  test_images: "images/test"
+  train_labels: "labels/train"
+  val_labels: "labels/val"
+  test_labels: "labels/test"
+  previews: "previews"
+  classes_file: "classes.txt"
+  data_yaml: "data.yaml"
+  metadata:
+    readme: "README.txt"
+    annotation_report: "annotation_report.csv"
+    negatives_report: "negatives_report.csv"
+    ai_generated_report: "ai_generated_report.csv"
+    removed_other_logo: "removed_other_logo.csv"
+    web_additions_report: "web_additions_report.csv"
+    templates_report: "templates_report.csv"
+
+templates:
+  images: "templates/images"
+  labels: "templates/labels"
+  previews: "templates/previews"
+  report: "templates_report.csv"
+  expected_count: 72
+  per_brand_count: 12
+
+brands:
+  0: "Yamaha"
+  1: "Roland"
+  2: "Kawai"
+  3: "Casio"
+  4: "Bosendorfer"
+  5: "Fazioli"
+
+expected_counts:
+  splits:
+    train: 246
+    val: 75
+    test: 47
+    total: 368
+  positive_images: 308
+  negative_images: 60
+  total_boxes: 319
+  annotation_report_rows: 379
+  source_types:
+    ai_generated: 28
+    augmented_from_ai: 29
+    augmented_from_real: 117
+    real_photo_cleaned: 116
+    real_photo_web: 18
+    real_photo: 60

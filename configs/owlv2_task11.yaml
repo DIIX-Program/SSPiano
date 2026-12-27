@@ -1,0 +1,20 @@
+model_id: google/owlv2-base-patch16-ensemble
+prompt_set: Prompt_Set_A_Baseline
+prompts:
+- Yamaha logo
+- Roland logo
+- Kawai logo
+- Casio logo
+- Bosendorfer logo
+- Fazioli logo
+score_threshold: 0.45
+nms_type: region_arbitration
+nms_iou_threshold: 0.3
+containment_threshold: 0.7
+validation_metrics:
+  macro_f1: 0.2556
+  micro_f1: 0.3824
+  macro_precision: 0.2098
+  macro_recall: 0.3319
+selection_rationale: Selected highest Validation Macro F1, breaking ties by Micro
+  F1 and Macro Precision.

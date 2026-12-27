@@ -1,0 +1,5 @@
+method,subset,mean_ms,total_tp,total_fp,total_fn,micro_precision,micro_recall,micro_f1,macro_precision,macro_recall,macro_f1
+A1_orb_full_image,all_test,43.41,0,0,38,0.0,0.0,0.0,0.0,0.0,0.0
+A1_orb_full_image,real_only,43.41,0,0,18,0.0,0.0,0.0,0.0,0.0,0.0
+A2_bp_orb_controlled_PROVISIONAL,all_test,494.61,0,0,38,0.0,0.0,0.0,0.0,0.0,0.0
+A2_bp_orb_controlled_PROVISIONAL,real_only,494.61,0,0,18,0.0,0.0,0.0,0.0,0.0,0.0
